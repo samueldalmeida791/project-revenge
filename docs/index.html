@@ -235,21 +235,11 @@ try {
   // Only fetch the manifest (file list), not the full data pack.
   const manifest = await (await fetch("data/payback.json?v=e1325fdb4fc7")).text();
   vfs_load(manifest, new Uint8Array(0));
-  const go = () => {
-    status.remove();
-    document.getElementById("payback").focus();
-    start();
-  };
-  if (new URLSearchParams(location.search).has("autostart")) {
-    go();
-  } else {
-    msg.textContent = "Payback";
-    document.getElementById("bar").remove();
-    const b = document.createElement("button");
-    b.textContent = "Click to start";
-    b.onclick = go;
-    status.append(b);
-  }
+  // Auto-start: skip the click-to-start button.
+  // Note: audio may be muted until first user interaction (browser policy).
+  status.remove();
+  document.getElementById("payback").focus();
+  start();
 } catch (e) {
   fail(`Could not start: ${e}`);
 }
