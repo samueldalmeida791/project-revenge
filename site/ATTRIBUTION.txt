@@ -1,0 +1,11 @@
+Payback web build
+==================
+
+Engine: btpf/re-payback (https://github.com/btpf/re-payback)
+License: MIT
+Original game: Payback by Apex Designs (2001)
+
+This build includes extracted game data from the original Payback CD.
+Personal use only. Do not distribute.
+
+Touch controls added to the web loader.

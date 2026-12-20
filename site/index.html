@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Payback</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden;
+    touch-action: none; -webkit-user-select: none; user-select: none; }
+  #payback { display: block; width: 100%; height: 100%; outline: none; }
+  #status {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 12px;
+    color: #ddd; font: 16px sans-serif; text-align: center; white-space: pre-line;
+  }
+  #bar { width: 320px; height: 8px; border: 1px solid #666; }
+  #fill { width: 0; height: 100%; background: #c33; }
+  #status button { font: 18px sans-serif; padding: 8px 24px; cursor: pointer; }
+
+  /* Touch controls */
+  #touch-ui { position: absolute; inset: 0; pointer-events: none; display: none; }
+  #touch-ui.active { display: block; }
+  .touch-zone { position: absolute; pointer-events: auto; }
+  #joystick-zone { left: 0; bottom: 0; width: 50%; height: 50%; }
+  #joystick-base {
+    position: absolute; width: 120px; height: 120px; border-radius: 50%;
+    border: 3px solid rgba(255,255,255,0.3); background: rgba(0,0,0,0.3);
+    left: 30px; bottom: 30px;
+  }
+  #joystick-knob {
+    position: absolute; width: 50px; height: 50px; border-radius: 50%;
+    background: rgba(255,255,255,0.5); left: 35px; bottom: 65px;
+    transform: translate(0, 0);
+  }
+  #buttons-zone { right: 0; bottom: 0; width: 50%; height: 50%; }
+  .touch-btn {
+    position: absolute; width: 64px; height: 64px; border-radius: 50%;
+    background: rgba(255,255,255,0.2); border: 2px solid rgba(255,255,255,0.4);
+    color: #fff; font: bold 14px sans-serif; display: flex;
+    align-items: center; justify-content: center;
+  }
+  .touch-btn.pressed { background: rgba(255,255,255,0.5); }
+  #btn-fire { right: 30px; bottom: 30px; }
+  #btn-action { right: 110px; bottom: 30px; }
+  #btn-jump { right: 30px; bottom: 110px; }
+  #btn-menu { right: 110px; bottom: 110px; }
+</style>
+</head>
+<body>
+<canvas id="payback" tabindex="0"></canvas>
+<div id="status"><div id="msg">Loading...</div><div id="bar"><div id="fill"></div></div></div>
+
+<div id="touch-ui">
+  <div id="joystick-zone" class="touch-zone">
+    <div id="joystick-base"><div id="joystick-knob"></div></div>
+  </div>
+  <div id="buttons-zone" class="touch-zone">
+    <div id="btn-fire" class="touch-btn">FIRE</div>
+    <div id="btn-action" class="touch-btn">ACT</div>
+    <div id="btn-jump" class="touch-btn">JUMP</div>
+    <div id="btn-menu" class="touch-btn">MENU</div>
+  </div>
+</div>
+
+<script type="module">
+import init, { vfs_load, start } from "./payback.js?v=fbca56680a7d";
+
+const msg = document.getElementById("msg");
+const fill = document.getElementById("fill");
+const status = document.getElementById("status");
+
+function fail(text) {
+  msg.textContent = text;
+  document.getElementById("bar").remove();
+  console.error(text);
+}
+
+async function fetchBytes(url, label) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
+  const total = Number(res.headers.get("content-length")) || 0;
+  if (!res.body || !total) return new Uint8Array(await res.arrayBuffer());
+  const out = new Uint8Array(total);
+  const reader = res.body.getReader();
+  let got = 0;
+  for (;;) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    out.set(value, got);
+    got += value.length;
+    fill.style.width = `${(100 * got / total).toFixed(1)}%`;
+    msg.textContent = `${label} ${(got / 1e6).toFixed(1)} / ${(total / 1e6).toFixed(1)} MB`;
+  }
+  return out;
+}
+
+// ---- Touch controls ----
+const isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+const KEY_MAP = {
+  up: 'KeyW', down: 'KeyS', left: 'KeyA', right: 'KeyD',
+  fire: 'Space', action: 'KeyE', jump: 'Space', menu: 'Escape',
+};
+const pressed = new Set();
+
+function keyEvent(type, code) {
+  const canvas = document.getElementById('payback');
+  canvas.dispatchEvent(new KeyboardEvent(type, { code, key: code, bubbles: true }));
+}
+
+function pressKey(name) {
+  const code = KEY_MAP[name];
+  if (code && !pressed.has(code)) {
+    pressed.add(code);
+    keyEvent('keydown', code);
+  }
+}
+
+function releaseKey(name) {
+  const code = KEY_MAP[name];
+  if (code && pressed.has(code)) {
+    pressed.delete(code);
+    keyEvent('keyup', code);
+  }
+}
+
+function releaseAll() {
+  for (const code of pressed) keyEvent('keyup', code);
+  pressed.clear();
+}
+
+if (isTouch) {
+  document.getElementById('touch-ui').classList.add('active');
+
+  // Virtual joystick
+  const zone = document.getElementById('joystick-zone');
+  const base = document.getElementById('joystick-base');
+  const knob = document.getElementById('joystick-knob');
+  const MAX_DIST = 50;
+  let joyId = null, joyStart = { x: 0, y: 0 };
+  const dirs = { up: false, down: false, left: false, right: false };
+
+  function updateJoy(dx, dy) {
+    const dist = Math.hypot(dx, dy);
+    const clamped = Math.min(dist, MAX_DIST);
+    const angle = Math.atan2(dy, dx);
+    const kx = Math.cos(angle) * clamped;
+    const ky = Math.sin(angle) * clamped;
+    knob.style.transform = `translate(${kx}px, ${ky}px)`;
+    const threshold = 15;
+    const newDirs = {
+      up: dy < -threshold, down: dy > threshold,
+      left: dx < -threshold, right: dx > threshold,
+    };
+    for (const d of ['up', 'down', 'left', 'right']) {
+      if (newDirs[d] && !dirs[d]) { pressKey(d); dirs[d] = true; }
+      if (!newDirs[d] && dirs[d]) { releaseKey(d); dirs[d] = false; }
+    }
+  }
+
+  zone.addEventListener('touchstart', (e) => {
+    e.preventDefault();
+    const t = e.changedTouches[0];
+    joyId = t.identifier;
+    const rect = base.getBoundingClientRect();
+    joyStart = { x: rect.left + rect.width/2, y: rect.top + rect.height/2 };
+    updateJoy(t.clientX - joyStart.x, t.clientY - joyStart.y);
+  }, { passive: false });
+
+  zone.addEventListener('touchmove', (e) => {
+    e.preventDefault();
+    for (const t of e.changedTouches) {
+      if (t.identifier === joyId) {
+        updateJoy(t.clientX - joyStart.x, t.clientY - joyStart.y);
+      }
+    }
+  }, { passive: false });
+
+  function endJoy(e) {
+    for (const t of e.changedTouches) {
+      if (t.identifier === joyId) {
+        joyId = null;
+        knob.style.transform = 'translate(0, 0)';
+        for (const d of ['up', 'down', 'left', 'right']) {
+          if (dirs[d]) { releaseKey(d); dirs[d] = false; }
+        }
+      }
+    }
+  }
+  zone.addEventListener('touchend', endJoy, { passive: false });
+  zone.addEventListener('touchcancel', endJoy, { passive: false });
+
+  // Action buttons
+  const btnDefs = [
+    ['btn-fire', 'fire'], ['btn-action', 'action'],
+    ['btn-jump', 'jump'], ['btn-menu', 'menu'],
+  ];
+  for (const [id, name] of btnDefs) {
+    const el = document.getElementById(id);
+    el.addEventListener('touchstart', (e) => {
+      e.preventDefault();
+      el.classList.add('pressed');
+      pressKey(name);
+    }, { passive: false });
+    const release = (e) => {
+      e.preventDefault();
+      el.classList.remove('pressed');
+      releaseKey(name);
+    };
+    el.addEventListener('touchend', release, { passive: false });
+    el.addEventListener('touchcancel', release, { passive: false });
+  }
+}
+
+// ---- Game bootstrap ----
+try {
+  msg.textContent = "Loading the game...";
+  await init({ module_or_path: "./payback_bg.wasm?v=fbca56680a7d" });
+  const manifest = await (await fetch("data/payback.json?v=e1325fdb4fc7")).text();
+  const pak = await fetchBytes("data/payback.pak?v=e1325fdb4fc7", "Loading the game data");
+  vfs_load(manifest, pak);
+  const go = () => {
+    status.remove();
+    document.getElementById("payback").focus();
+    start();
+  };
+  if (new URLSearchParams(location.search).has("autostart")) {
+    go();
+  } else {
+    msg.textContent = "Payback";
+    document.getElementById("bar").remove();
+    const b = document.createElement("button");
+    b.textContent = "Click to start";
+    b.onclick = go;
+    status.append(b);
+  }
+} catch (e) {
+  fail(`Could not start: ${e}`);
+}
+</script>
+</body>
+</html>
