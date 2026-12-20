@@ -1,0 +1,98 @@
+# [phrase number],[language code] = "[text]"
+#
+# Language Codes:
+# 0 = English
+
+0 = "Harry je v te^¾avah - pojdi mu pomagat."
+1 = "Neuporaben si, a ve^¹ to?"
+
+2 = "Tvoj cilj v tej stopnji je 2000000 to^èk. Naloge dobi^¹ prek telefona."
+
+3 = "Moj Bog! Gara^¾o je ravnokar razneslo, Harry pa je bil ^¹e vedno v njej - ubij barabo, ki je to naredila!"
+4 = "Dobil si ga! Lepo - tu je sto tiso^èakov."
+5 = "Ti idiot - pobegnil ti je!"
+
+6 = "Eden mojih sodelavcev meni, da nisi primeren za to delo, zato sem z njim stavil, da lahko ubije^¹ 4 policiste v manj kot 3 minutah. Ne razo^èaraj me."
+7 = "Enega si ^¾e, ostanejo ti ^¹e trije."
+8 = "Dveh policistov ^¾e ni ve^è."
+9 = "Iz tebe je kar izbruhnilo nasilje, kajne? To mi je v^¹e^è."
+10 = "Dobro delo! Tu je tvoj dele^¾ denarja."
+12 = "^Èas je potekel, ti nesposobna zguba - ravnokar si me stal 500 tiso^èakov!"
+13 = "Izgleda, da je moj sodelavec upravi^èeno dvomil vate. Ravnokar si me stal pol milijona!"
+
+14 = "Odgovor na telefon"
+
+15 = "Ju^¾no od voja^¹ke baze je prodajalna Quik-e-mart. Vdri vanjo."
+16 = "To je to - sedaj pa poberi robo."
+17 = "Odli^èno - spravi zdaj to v Jonovo gara^¾o."
+18 = "Ne prenese^¹ napetosti, kajne?"
+19 = "Lepo opravljeno. Tu je tvoj dele^¾ - enkratnih 150 tiso^èakov."
+20 = "Enostavno nisi dovolj hiter."
+
+21 = "Zvezna policija je izvedela za na^¹e posle z avtomobili - hitro pridi sem in odvrzi vse avtomobile v morje."
+22 = "V redu, sedaj ga odvrzi v morje."
+23 = "Odli^èno! Sedaj pojdi po naslednjega."
+24 = "V redu, tu je tvoj denar."
+25 = "Ti idiot - moral bi ga odvre^èi v morje! ^Èe zvezna policija najde dokaze, bom poskrbel, da bo^¹ za to odgovarjal ti."
+26 = "Tega enostavno ne morem verjeti! Niti enega avtomobila ti ni uspelo vre^èi v morje!"
+27 = "Ti neuporabni bebec!"
+28 = "Enostavno nisi dovolj hiter!"
+
+29 = "Uni^èil si prekleti kombi!"
+30 = "Kaj ne zna^¹ NI^ÈESAR narediti prav?"
+
+31 = "Jimmy je za cerkvijo ravnokar odvrgel aktovko. Pojdi jo iskat."
+32 = "Kaj je v njej?"
+33 = "Verjemi mi, no^èe^¹ vedeti."
+34 = "Ti idiot!"
+35 = "V redu, sedaj jo odnesi do odlagali^¹^èa v parku."
+36 = "Sedaj po^èakaj, da nekdo pride ponjo, a naj te ne opazi. Pri^¹el bo z jugovzhoda."
+37 = "Ti kreten! Opazil te je!"
+38 = "Ubil si ga, idiot!"
+39 = "V redu, pobral jo je. Ne dovoli mu, da ti pobegne."
+40 = "U^¹el ti je!"
+41 = "Dobro opravljeno! Tu je denar."
+
+42 = "Varnostni sistem je vklju^èen. To vozilo bo eksplodiralo v 10 sekundah."
+
+43 = "Eden mojih sodelavcev je ravnokar opazil tekmeca s poltovornjakom pri banki. Izbri^¹i ga."
+44 = "To si zares zasral, kajne?"
+45 = "Dobro opravljeno! Ne bo nam ve^è kradel posla. Tu je tvoj denar."
+
+46 = "Ravnokar smo izvedeli, da ima eden na^¹ih tekmecev po^¹iljko droge v kombiju s sladoledom na severu mesta. Ukradi ga."
+47 = "To je past! Kombi bo eksplodiral ^èaz 55 sekund, ali ^èe ga bo^¹ poskusil zapustiti. Odpelji ga v Rayevo gara^¾o in to uredi."
+48 = "Prepo^èasi."
+49 = "Odli^èno! Tu je tvoj denar za tveganje."
+50 = "Saj sem ti rekel, da ne sme^¹ iz vozila!"
+
+51 = "Bodi pozoren na sumljiva parkirana vozila. Pogosto vsebujejo presene^èenja - nekatera dobra, druga ne tako dobra."
+
+52 = "Nekaj na^¹ih tekmecev izvaja posel na zapu^¹^èenem ozemlju za stavbami, ju^¾no od voja^¹ke baze. Izbri^¹i jih."
+53 = "Lepo - sedaj dobi ^¹e ostale."
+54 = "Odli^èno. Zadnji posku^¹a pobegniti - eliminiraj ga."
+55 = "Dobro opravljeno delo."
+56 = "Pustil si mu pobegniti!"
+57 = "Popolnoma neuporaben si!"
+58 = "Te bande si med seboj ne zaupajo, zato pazi na njihove okrepitve. So v veliki premo^èi, zato jih morda lahko poskusi^¹ povoziti, po mo^¾nosti z vozilom, ki bo zdr^¾alo nekaj neposrednih zadetkov."
+
+59 = "Bodi pozoren na bli^¾njice - te niso nujno ozna^èene na karti."
+
+69 = "^©ef namerava re^¹iti svoje ljudi iz je^èe. Odpelji avtobus z vzhodnega parkiri^¹^èa do zapora."
+70 = "Smola, de^èko."
+71 = "Kaj ne more^¹ ni^èesar narediti prav?"
+72 = "V redu, ^¹ef jim je ravnokar omogo^èil pobeg. Pridi tja pred policijo!"
+73 = "Prepo^èasen si! Prispela je policija in jih vse polovila!"
+74 = "V redu, prihajajo. Po^èakaj tu, da vsi vstopijo."
+75 = "Kaj za vraga po^ène^¹? Spravi se nazaj v avtobus!"
+76 = "V redu, zdaj pa nehaj po^èenjati neumnosti!"
+77 = "Odli^èno, sedaj jih odpelji v varno hi^¹o."
+78 = "Ti bedak! Eden od zapornikov ti je umrl! Zaradi tega ti bom od pla^èila odbil trideset tiso^èakov!"
+79 = "V redu, sedaj po^èakaj, da vsi izstopijo."
+80 = "No, tole si pa res popolnoma zasral, kajne? Niti en zapornik ni pre^¾ivel!"
+81 = "Lepo! Tu je tvoj denar - enkratnih sto petdeset tiso^èakov!"
+82 = "Ni slabo, pobeg iz zapora z eno ^¾rtvijo. Tu je tvoj denar - sto dvajset tiso^èakov."
+83 = "Kako si lahko dopustil, da sta umrla dva izmed mojih najbolj^¹in mo^¾? Od tvoje nagrade bom odbil ^¹estdeset tiso^èakov - tu ima^¹ devetdeset tiso^èakov."
+84 = "Re^¹iti si uspel le dva ^èloveka, ti nesposobna baraba! Dam ti samo ^¹estdeset tiso^èakov."
+85 = "Ti podlasica! Dopustil si, da so ^¹tirje od mojih petih mo^¾ umrli! Ker sem mo^¾ beseda, ti bom ^¹e vedno pla^èal, toda dobi^¹ samo trideset tiso^èakov."
+
+400 = "Res nisem mislil, da bo to komu uspelo - dobro opravljeno!"

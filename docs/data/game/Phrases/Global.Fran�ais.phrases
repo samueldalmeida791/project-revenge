@@ -1,0 +1,495 @@
+# [phrase number] = "[text]"
+
+# The first few phrases in this file are glued together to make a sentence describing all the player's crimes
+# Example:
+# 2030 + " 1 " + 2001 + ", 3 " + 2006 + " " + 2000 + " 2 " + 2014 + "."
+# In English:
+# "You committed 1 shunt 'n bump, 3 murder ones and 2 counts of GBH."
+# Make sure translated phrases still make sense when concatenated like this.
+
+2000 = "et"
+2001 = "détournement de voiture"        # The crime of ramming another car (singular)
+2002 = "détournements de voitures"      # The crime of ramming another car (plural)
+2003 = "vol de voiture"                 # The crime of stealing a car (singular)
+2004 = "vols de voitures"               # The crime of stealing a car (plural)
+2005 = "assassinat"                     # The crime of killing someone (singular)
+2006 = "assassinats"                    # The crime of killing someone (plural)
+2007 = "usage d'arme à feux"            # The crime of firing a gun (singular)
+2008 = "usages d'armes à feux"          # The crime of firing a gun (plural)
+2009 = "dégat matériel sur voiture"     # The crime of damaging another car (singular)
+2010 = "dégats matériels sur voitures"  # The crime of damaging another car (plural)
+2011 = "excès de vitesse"               # The crime of going too fast (singular)
+2012 = "excès de vitesse"               # The crime of going too fast (plural)
+2013 = "blessure sur personne"          # The crime of injuring someone (singular)
+2014 = "blessures sur personnes"        # The crime of injuring someone (plural)
+2015 = "Vous étes arrété pour"          # Introductory phrase (if arrested)
+2030 = "Vous étes mort pour"            # Introductory phrase (if died)
+
+
+2016 = "Tué!" # When you are killed whilst on foot
+2017 = "Arrété!" # When you are arrested
+2018 = "Coulé!" # When you sink
+2019 = "Carbonisé!" # When you burn
+2020 = "Eclaboussé sur le sol!" # When you are blown apart whilst on foot
+2021 = "Ecrasé au sol!" # When you are run over
+2024 = "Accidenté!" # When you are killed whilst in a vehicle
+2025 = "Désintégré!" # When you are blown apart whilst in a vehicle
+
+2022 = "Mission achevée!"
+2023 = "Niveau terminé!"
+2026 = "Partie terminée!"
+2027 = "Bonus humouristique!"
+2028 = "Mission échouée!"
+2029 = "Tuer avec frénésie!"
+# 2030 taken
+2037 = "Bonus tueur de flics!"
+
+# 2038 taken
+
+2039 = "Non trouvé!"
+
+# The trailing spaces in the following phrases should not be omitted!
+2040 = "Temps Global: "
+2041 = "Médaille de Bronze!"
+2042 = "Médaille d'Argent!"
+2043 = "Médaille d'Or!"
+2044 = "NIVEAU TERMINE!"
+2045 = "PARTIE TERMINEE!"
+2046 = "Temps écoulé: "
+2047 = "PARTIE TERMINEE!"
+2048 = "Félicitations!"
+2049 = "Appuyez sur F1 pour continuer!"
+
+2073 = "Niveau maxi: Bronze"
+2074 = "Niveau maxi: Argent"
+2075 = "Niveau maxi: Or"
+
+2076 = "(Pour atteindre un niveau maxi Argent, Vous devez battre le temps Argent de chaque niveau.)"
+2077 = "(Pour atteindre un niveau maxi Or, Vous devez battre le temps Or de chaque niveau.)"
+2078 = "Bien joué! Vous obtenez l'OR!"
+
+# The trailing and proceeding spaces in the following phrases should not be omitted!
+2050 = "Retourner au jeux"
+2051 = "Quitter l'écran de présentation"
+2052 = "Bruitages: "
+2053 = "Flou de mouvement: "
+2056 = "But: S'échapper de prison"
+2057 = " points"
+2058 = "But: Prendre "
+2059 = "Temps écoulé: "
+2060 = "Eteind"
+2061 = "Flares seulement"
+2062 = "Flares et artifacts"
+2070 = "Etes-vous sur?"
+2071 = "Oui"
+2072 = "Non"
+
+# 2073, 2074, 2075, 2076, 2077, 2078 taken
+
+2080 = "Désactivé"
+2081 = "Activé"
+
+2082 = "CHARGER JEUX"
+2083 = "JEUX SAUVEGARDE!"
+2084 = "ENTRER UN NOM DE FICHIER"
+2085 = "MENU PRINCIPAL"
+2086 = "MENU DU JEUX"
+2087 = "CHOIX DU NIVEAU"
+2088 = "ENTRER UN NOM"
+2089 = "SAUVER JEUX"
+2131 = "PREFERENCES CD AUDIO"
+2135 = "PREFERENCES MULTIJOUEURS"
+
+2090 = "Commencer nouvelle partie"
+2091 = "Charger partie sauvegardée"
+2092 = "Visionner Replay sauvegardé"
+2093 = "Crédits"
+2094 = "Préférences CD audio"
+2132 = "Choisir la langue"
+2130 = "Quitter le jeux"
+
+2133 = "Jeux avec plusieurs joueurs"
+2134 = "Jeux avec un joueur"
+
+2159 = "Voir épilogue"
+2109 = "Voir introduction"
+
+2095 = "Jouer"
+2096 = "Sauver"
+2097 = "Voir partie sauvegardée"
+2098 = "Sauver partie sauvegardée"
+2099 = "Fin du jeux"
+
+2100 = "Bazooka (4)"
+2101 = "Lance-Flammes (75)"
+2102 = "Grenades (6)"
+2103 = "Fusil (100)"
+2104 = "Fusil de chasse (20)"
+2105 = "Information"
+2106 = "Pistolet (30)"
+2107 = "Bombe radio-commandé (1)"
+2108 = "Clé"
+
+# 2109 taken
+
+2110 = "Continuer"
+2111 = "JEUX CHARGE!"
+2112 = "EMPLACEMENT VIDE!"
+2113 = "SELECTIONNER REPLAY"
+2114 = "Annuler"
+2115 = "FICHIER NON TROUVE"
+2116 = "MAUVAIS NUMERO DE VERSION"
+2038 = "IMPOSSIBLE DE TROUVER LA CARTE"
+2117 = "REPLAY SAUVE!"
+2118 = "REPLAY CHARGE!"
+2119 = "(Appuyer sur ESC pour annuler)"
+2120 = "Voir Replay"
+2121 = "Annuler"
+
+2122 = "Durée:"
+2123 = "Images par secondes (moyenne):"
+2124 = "Ville:"
+2125 = "Niveau:"
+2126 = "Replay:"
+
+2127 = "VOIR REPLAY"
+
+2149 = "fps"
+
+# 2128, 2129, 2130, 2131, 2132, 2133, 2134, 2135 taken
+
+2136 = "ENTRER NOM DU DEVICE"
+2137 = "ENTRER NUMERO D'UNITE"
+2138 = "  Device : Inconnu"
+2139 = "   Unite : Inconnu"
+2140 = "  Device : "
+2141 = "   Unite : "
+2142 = " Musique : Aucune"
+2143 = " Musique : Mode Radio"
+2144 = " Musique : En Continu"
+2145 = " Musique : Hors service"
+2148 = "OK"
+
+# 2149 taken
+
+2150 = "Bouge ton cul vers le téléphone pour une autre mission."
+2151 = "Bouge ton arrière train vers le téléphone pour une autre mission."
+2152 = "Colle ta tète au téléphone pour une autre mission."
+2153 = "Va à la cabine pour une autre mission."
+2154 = "Remue ton cul vers le téléphone pour une autre mission."
+2155 = "Poste-toi près du téléphone pour une autre mission."
+2156 = "Ta tète près du téléphone pour une autre mission."
+2157 = "Pousse ta tète vers la cabine pour une autre mission."
+2158 = "Va donc vers la cabine pour avoir d'autres missions."
+
+# 2159 taken
+
+# Multiplayer stuff
+2160 = "Joueurs"
+2161 = "Gagnée(s):"
+2162 = "Perdue(s):"
+2163 = "Nul(s):"
+2164 = "Joypad PSX"
+2165 = "Joypad CD32"
+2166 = "Manette"
+2167 = "Clavier"
+2168 = "Eteind"
+2169 = "CPU"
+#       Keep the following 5 lines shorter than this:
+#       |--------------------------------------|
+2175 = "F1:Entrer/Sortir  F2/F3:Change armes"
+2176 = "F8:Entrer/Sortir  F9/F10:Change armes"
+2177 = "Backspace:Entr./Sort. Del/Help:Ch armes"
+2178 = "Enter:E/S   +/-:Ch armes Pavé numérique"
+2179 = "(Au moins 2 joueurs sont requis)"
+2186 = "Vous étes vainqueur!"
+2187 = "Vous avez perdu!"
+2188 = "Vous étes à égalité!"
+2189 = "Nbre de tué(s):"
+2173 = "Joueur %d gagne le match!"
+2174 = "Match annulé."
+2128 = "Le match était serré."
+2129 = "RESULTATS"
+2198 = "Rejouer"
+2199 = "Nombre de joueurs:"
+2329 = "Morts requises:"
+
+
+2170 = "1. Ville de Freedom"
+2171 = "2. Ville de Los Francos"
+2172 = "3. Ville de Coronay"
+
+# 2175, 2176, 2177, 2178 taken
+
+
+# These are the names of the levels - they're all named after songs, in case you were wondering where the weird names came from(although you should still translate them)
+# Should not be any longer than this: (You might have to come up with shorter names to do this)
+#       |----------------|
+2180 = "Prèt Où Pas Prèt"
+2181 = "Gangster Tripping"
+2182 = "Ruée Vers l'OR"
+2183 = "Télécomande"
+2184 = "Pris Par Les Flics" # Fuzz = Police
+2185 = "Born Slippy"
+
+# 2186, 2187, 2188, 2189 taken
+
+# Keyfile stuff
+2190 = "Entrez votre clé (qui se trouve dans la boite du jeu):"
+2191 = "OK"
+2192 = "Annuler"
+2193 = "Clé invalide !"
+2194 = "Clé acceptée !"
+
+# 2198, 2199 taken
+
+# " " = Centered + in big writing
+# "#" = Left + in blue writing
+# "@" = Right + in red writing
+# "$" = Centered + in blue writing
+# "?" = Centered Payback logo
+# "!" = End of text
+# "%" = Centered + in red writing
+# "£" = screen_height/2
+
+2200 = " Développement"
+2201 = " "
+# Note: Do not remove the space between the quotes
+2202 = "#Programmation"
+2203 = "@James Daniels"
+2204 = "#"
+2205 = "#Graphisme"
+2206 = "@James Daniels"
+2207 = "@George Davis"
+2208 = "@Niko Moreira"
+2209 = "#"
+2210 = "#Son"
+2211 = "@James Daniels"
+2212 = "#"
+2213 = "#Création des niveaux"
+2214 = "@James Daniels"
+2215 = "@Chris Spurway"
+2216 = "#"
+2217 = "#Création des objets"
+2218 = "@James Daniels"
+2219 = "@Chris Spurway"
+2220 = "@Chris Daniels"
+2221 = "#"
+2222 = "#Photographie"
+2223 = "@Bruce Daniels"
+2224 = "@Chris Daniels"
+2225 = " "
+2226 = " "
+2227 = " Musique"
+2228 = " "
+2229 = "$Anomos                Chuckie Dogg Fresh"
+2230 = "$Cynic Guru            eH Factor         "
+2231 = "$Gigas                 JED               "
+2232 = "$mellow26              The Oldominion    "
+2233 = "$Seeds of Labor        Venom Records     "
+# Note: Trailing spaces are required
+2234 = " "
+2235 = " "
+2236 = " Localisation"
+2237 = " "
+2238 = "#Co-ordinateur des traductions"
+2239 = "@Stefano Guidetti"
+2240 = "#"
+2241 = "#Equipe Tchèque"
+2242 = "@Boleslav Kristen"
+2243 = "@Petr Hudecek"
+2244 = "#"
+2245 = "#Equipe Française"
+2246 = "@Christophe Lygrisse"
+2247 = "@Philippe Bovier"
+2248 = "@Philippe Ferrucci"
+2249 = "#"
+2250 = "#Equipe Allemande"
+2251 = "@Dirk Neubauer"
+2252 = "@Horst Schumann"
+2253 = "#"
+2254 = "#Equipe Italienne"
+2255 = "@Massimo Mascia"
+2256 = "@Stefano Guidetti"
+2257 = "#"
+2259 = "#Equipe Norvégienne"
+2259 = "@Nicolas Mendoza"
+2260 = "#"
+2261 = "#Equipe Serbe"
+2262 = "@Marko Mihailovic"
+2263 = "@Ljubomir Jankovic"
+2264 = "#"
+2265 = "#Equipe Slovène"
+2266 = "@Damir Arh"
+2267 = "@Uros Bogataj"
+2268 = "#"
+2269 = "#Equipe Espagnole"
+2270 = "@Javier de las Rivas"
+2271 = "@David Rey"
+2272 = "#"
+2273 = "#Equipe Suédoise"
+2274 = "@Johan Samuelsson"
+2275 = "@Lars Jansson"
+2276 = " "
+2277 = " "
+2278 = " Tests"
+2279 = " "
+2280 = "$James Daniels           Chris Spurway   "
+2281 = "$Max Robinson            Gary Storm      "
+2282 = "$George Davis            Chris Daniels   "
+2283 = "$Richard Field           David Stroud    "
+2284 = "$Niko Moreira            Fabio Trotta    "
+2285 = "$Juergen Theiner         Robert Williams "
+2286 = "$Stefan Martens          Johan Samuelsson"
+2287 = " "
+2288 = " "
+2289 = " Remerciements"
+2290 = " "
+2291 = "$Up Rough Soundsystem"
+2292 = "$Blittersoft"
+2293 = "$Steffen Haeuser"
+2294 = "$Chris Page"
+2295 = "$Peter McGavin"
+2296 = "$Ceux que j'ai oublié"
+2297 = "£"
+2298 = "?"
+2299 = "$(c) 2001 Apex Designs"
+2300 = "!"
+
+
+# Map Editor phrases - all these should be kept to 12 characters or less
+
+2306 = "Normal" # face is texturemapped
+2307 = "Genlock" # face is genlocked (colour 0 is transparent)
+2308 = "Alpha" # face is alpha-channelled
+2309 = "Réflection" # face is reflective
+2310 = "Face: Haut" # top face of cube is selected
+2311 = "Face: Nord" # North face of cube is selected
+2312 = "Face: Est" # East face of cube is selected
+2313 = "Face: Sud" # South face of cube is selected
+2314 = "Face: Ouest" # West face of cube is selected
+2315 = "Chargement"
+2316 = "Routing" # joined with 2317 to give "Routing Mode"
+2317 = "Mode" #
+2318 = "Node:%d" # shows currently selected node, %d will be replaced with current node number, keep short
+2319 = "Lien%d: %u" # shows one of the links from the currently selected node, %d with be 1-4, %u will be a reference number
+2320 = "Lien%d: Aucun" # shows that one of the links from the currently selected node is disabled, %d will be 1-4
+2321 = "Etteind" # mode for cubes/faces that are turned off
+2322 = "Plat" #  mode for cubes that are flat
+2323 = "Vertical" # mode for cubes that are sloped vertically
+2324 = "Horizontal" # mode for cubes that are sloped horizontally
+2325 = "RVert" # mode for cubes that are sloped vertically (reversed)
+2326 = "RHoriz" # mode for cubes that are sloped horizontally (reversed)
+2327 = "Inversée: Oui" # face is flipped
+2328 = "Inversée: Non" # face is not flipped
+# 2329 taken
+2380 = "Aucun" # no weather effects
+2381 = "Neige" # snow effects enabled
+2382 = "Pluie" # rain effects enabled
+2383 = "Nuit" # Time: Night
+2384 = "Jour" # Time: Day
+2385 = "Sauvegarde"
+
+
+# Vehicle names
+2330 = "Mundaneo"       # Don't translate
+2331 = "Pug"            # Don't translate
+2332 = "Diblo"          # Don't translate
+2333 = "Bus"            # Translate
+2334 = "Vapour"         # Don't translate
+2335 = "Pug GTI"        # Don't translate
+2336 = "Fjord"          # Don't translate
+2337 = "Fourgon"        # Translate
+2338 = "Limo"           # Translate
+2339 = "Voiture de police"     # Translate
+2340 = "Scooby"         # Don't translate
+2341 = "Tank"           # Translate
+2342 = "Evo"            # Don't translate
+2343 = "Taxi"           # Translate
+2344 = "Camion glace"  # Translate
+2345 = "Pickup"   # Translate
+2346 = "Hotrod"         # Translate
+2347 = "Helicoptère"     # Translate
+2348 = "Pug de course"   # Translate 'Racer', but not 'Pug'
+2349 = "Camion"          # Translate
+2350 = "Fourgon de police"     # Translate
+2351 = "Camion de contrôle"       # Translate (it's a truck that can be used to control a remote controlled car)
+2352 = "Voiture télé-commandée"  # Translate
+2353 = "Bateau"           # Translate
+2354 = "Voiture fusée"     # Translate
+2355 = "Vapour GT"      # Translate 'GT', but not 'Vapour'
+
+
+# " " = Centered + in big writing
+# "#" = Left + in blue writing
+# "@" = Right + in red writing
+# "$" = Centered + in blue writing
+# "?" = Centered Payback logo
+# "!" = End of text
+# "%" = Centered + in red writing
+# "£" = screen_height/2
+
+#        123456789012345678901234567890123456789012345
+# !!IMPORTANT NOTE!!
+# Lines must not go past this point------------------|
+# (if they do, wrap words (preserving incremental phrase numbers) to maintain max line length)
+2400 = "?"
+2401 = "$Démo jouable de 3 minutes"
+2402 = " "
+2403 = "%Merci d'acheter le jeu complet qui contient:"
+2404 = " "
+2405 = "$3 villes immenses à explorer et de très"
+2406 = "$nombreuses missions à remplir."
+2407 = "$"
+2408 = "%Conduisez tanks, hélicoptères, bateaux, bus,"
+2409 = "%voitures télé-commandées et des douzaines"
+2410 = "%d'autres véhicules."
+2411 = "$"
+2412 = "$Différentes conditions météo - pluie, neige,"
+2413 = "$soleil, jour ou nuit."
+2414 = "$"
+2415 = "%Missions secrètes."
+2416 = "$"
+2417 = "$Pleine gestion des cartes graphiques."
+2418 = "$"
+2419 = "%Son stéréo sur 12 canaux. Simulation"
+2420 = "%réaliste de l'effet doppler."
+2421 = "$"
+2422 = "$Gestion des manettes PSX et CD32."
+2423 = "$"
+2424 = "%Bande son professionnelle sur CD."
+2425 = "$"
+2426 = "$Disponible en de nombreuses langues, dont"
+2427 = "$Français, Anglais, Allemand, Italien,"
+2428 = "$Espagnol, Norvégien, Suédois, Tchèque,"
+2429 = "$Slovène et Serbe."
+# Note: Put current language first in list
+2430 = "$"
+2431 = "%Animation des personnages en motion capture."
+2432 = "$"
+2433 = "$Moteur 3D. Plaquage correct des textures en"
+2434 = "$perspective, réflexions sur les voitures,"
+2435 = "$réflexions bump, effets étendus de"
+2436 = "$transparence et ombres en temps réel."
+2437 = "$"
+2438 = "%Match à mort mode multijoueurs - jusqu'à 4"
+2439 = "%en même temps."
+2440 = "£"
+2441 = "$Vous pouvez acheter le jeu sur notre site"
+2442 = "$sécurisé en payant par carte:"
+2443 = "%www.apex-designs.net/shop/"
+2444 = "$(C'est la méthode que nous préférons.)"
+2445 = " "
+2446 = "%Ou vous pouvez appeler Blittersoft:"
+2447 = "%Ventes: +44 (0)1908 225454            "
+2448 = "%   Fax: +44 (0)1909 579740            "
+2449 = "%   Web: www.blittersoft.com/pback.html"
+2450 = " "
+2451 = "$Merci d'aider les développeurs Amiga !"
+2452 = "!"
+
+2470 = "PAYBACK - DEMO JOUABLE"
+2471 = "Cette démo vous permet de jouer au premier niveau de Payback pendant 3 minutes au terme desquelles le jeu quittera."
+2472 = "Cette démo est distribuable librement, mais ne doit pas être modifiée. Utilisez à vos propres risques."
+
+2490 = "Temps écoulé!" # new

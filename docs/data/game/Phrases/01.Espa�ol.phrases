@@ -1,0 +1,98 @@
+# [phrase number],[language code] = "[text]"
+#
+# Language Codes:
+# 0 = English
+
+0 = "Harry está en un apuro - vé a ayudarle."
+1 = "Eres un inútil, ¿lo sabías?"
+
+2 = "Tu objetivo en este nivel es conseguir 2.000.000 de puntos. Contesta al teléfono para escoger misiones."
+
+3 = "¡Oh Cielo santo! El garaje acaba de explotar, con Harry dentro. ¡Mata al malnacido que lo ha hecho!"
+4 = "¡Lo has pillado! Bien hecho, aquí tienes 100 de los grandes."
+5 = "¡Idiota! ¡Le has dejado escapar!"
+
+6 = "Uno de mis socios piensa que no vales para este trabajo, así que he apostado contra él a que puedes matar a 4 polis en menos de 3 minutos. No me falles."
+7 = "Uno menos, quedan tres."
+8 = "Bien, ya son dos ratas menos."
+9 = "¡Tienes un lado realmente violento! Me gusta."
+10 = "¡Buen trabajo! Aquí está tu parte."
+12 = "Maldito perdedor, se te ha acabado el tiempo. ¡Me has costado 500 de los grandes!"
+13 = "Parece que mi socio tenía razón al dudar de ti. ¡Me has costado medio millón!"
+
+14 = "Contesta al teléfono"
+
+15 = "Hay un 'súper' al sur de la base militar. Arrásalo."
+16 = "Así se hace, ahora hazte con ello."
+17 = "Fantástico, ahora llévatelo al garaje de Jon."
+18 = "No soportas muy bien la presión, ¿no?"
+19 = "Bien hecho. Aquí está tu parte, 150 de los grandes."
+20 = "No eres lo suficientemente rápido."
+
+21 = "Los federales están buscando nuestros coches. Sal de aquí rápido y tira todos los coches en el mar."
+22 = "Vale, ahora tíralo al mar."
+23 = "¡Genial! Ahora vé a por el siguiente."
+24 = "De acuerdo, toma tu dinero."
+25 = "¡Idiota, se suponía que tenías que tirarlo al mar! Como los federales encuentren alguna prueba en él, me aseguraré de hacértelo pasar mal."
+26 = "¡Pero bueno, esto es el colmo! ¡No has podido mandar ni un puto coche al mar!"
+27 = "¡Maldito inútil!"
+28 = "¡No eres lo suficientemente rápido!"
+
+29 = "¡Has hecho saltar por los aires la maldita furgoneta!"
+30 = "¿Pero es que eres incapaz de hacer una sóla cosa bien?"
+
+31 = "Jimmy acaba de dejar un maletín detrás de la iglesia. Vé a recogerlo."
+32 = "Y bien, ¿qué hay dentro?"
+33 = "Confía en mí, no quieres saberlo."
+34 = "¡Idiota!"
+35 = "De acuerdo, ahora llévalo al lugar de entrega en el parque."
+36 = "Ahora espera al contacto, pero no dejes que te vea. Vendrá por el sudeste."
+37 = "¡Inútil! ¡Has dejado que te viese!"
+38 = "¡Idiota, le has matado!"
+39 = "De acuerdo, ya lo ha cogido. Ahora, no le pierdas de vista."
+40 = "¡Le has dejado escapar!"
+41 = "¡Buen trabajo! Toma tu parte."
+
+42 = "Sistema de seguridad activado. Este vehículo se autodestruirá en 10 segundos."
+
+43 = "Uno de mis socios ha descubierto a un competidor conduciendo un camión de recogida cerca del banco. Deshazte de él."
+44 = "Qué, has metido la pata hasta el fondo, ¿no?"
+45 = "¡Buen trabajo! Ése ya no se meterá más en nuestros asuntos. Toma tu dinero."
+
+46 = "Nos acaban de soplar que uno de nuestros rivales tiene un cargamento de drogas en una furgoneta de helados al norte de la ciudad. Róbaselo."
+47 = "¡Es una trampa! La furgoneta está preparada para explotar dentro de 55 segundos o cuando intentes salir. Llévala al garaje de Ray para que lo solucione."
+48 = "Demasiado lento."
+49 = "¡Bien! Toma tu dinero por las molestias."
+50 = "¡Te dije que las puertas estaban conectadas al mecanismo!"
+
+51 = "Ojo con los coches aparcados que sean sospechosos. A menudo contienen sorpresas - algunas buenas, otras no tanto."
+
+52 = "Algunos de nuestros rivales están haciendo un trato en el basurero, detrás de los edificios al sur de la base militar. Acaba con ellos."
+53 = "Muy bien, ahora deshazte de todos ellos."
+54 = "Bien. El último se está haciendo de rogar, elimínalo."
+55 = "Un trabajo bien hecho."
+56 = "¡Le has dejado escapar!"
+57 = "¡Eres un maldito inútil!"
+58 = "Estas bandas no se fían de nadie, así que hazles de guardaespaldas. Vas prácticamente desarmado, así que puede que te interese atropellarles, preferiblemente con un vehículo que aguante unos cuantos golpes."
+
+59 = "Estate atento a posibles atajos, que puede que no aparezcan en el mapa."
+
+69 = "El jefe va a fugarse de la cárcel. Lleva a la prisión el autobús que se encuentra en el aparcamiento del parque de la zona este."
+70 = "Mala suerte, chaval."
+71 = "¿Eres incapaz de hacer algo bien?"
+72 = "De acuerdo, el jefe acaba de saltar la verja. ¡Vé a recogerlo antes de que lo haga la poli!"
+73 = "¡Eres demasiado lento, la policía ha llegado antes y los ha capturado a todos!"
+74 = "Muy bien, aquí vienen. Espera aquí a que suban todos."
+75 = "¿Qué demonios haces? ¡Vuelve al autobús!"
+76 = "¡Vale, ahora deja de hacer el ganso!"
+77 = "Genial, ahora llévalos al escondite."
+78 = "¡Maldito idiota! ¡Has dejado morir a uno de los prisioneros! ¡Por esto te descontaré 30 de los grandes!"
+79 = "De acuerdo, ahora espera a que se bajen los muchachos."
+80 = "¡Tío, la has cagado a base de bien! ¡No ha quedado ni uno vivo!"
+81 = "¡Bien hecho! Toma el dinero. ¡150 de los grandes!"
+82 = "No está mal, una fuga de prisión con una sóla baja. Ten tu parte, 120 de los grandes."
+83 = "¿Cómo has podido dejar morir a dos de mis mejores hombres? Te descuento 60 de los grandes por esto, aquí tienes 90."
+84 = "¡Sólo has conseguido rescatar a dos hombres, maldito incompetente! Con 60 de los grandes vas que chutas."
+85 = "¡Inútil, has dejado morir a cuatro de los cinco hombres...! En fin, como soy un hombre de palabra, te voy a pagar a pesar de todo, pero sólo recibirás 30 de los grandes."
+
+400 = "Pensé que nadie sería capaz de conseguirlo. ¡Buen trabajo!"

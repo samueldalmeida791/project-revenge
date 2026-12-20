@@ -1,0 +1,26 @@
+# [phrase number],[language code] = "[text]"
+#
+# Language Codes:
+# 0 = English
+
+0 = "Fuga de la cárcel"
+1 = "Los polis han hecho una redada en tu casa y te han apartado de la vida normal. Pero aún no se ha hecho la prisión de la que no puedas fugarte."
+2 = "Los guardias se han dado cuenta de que te has largado y han dado la alarma. Conduce hasta nuestro garaje al este de la ciudad, ¡pero vigila que no te capturen!"
+
+3 = "¡Has hecho saltar la alarma! ¡Acabas de hacer la fuga diez veces más complicada!"
+4 = "¡Psst! ¡Por aquí!"
+5 = "Me han enviado para abrirte la celda. Ahora apáñatelas."
+
+6 = "Esto podría venirte bien."
+7 = "¡Mierda! Está cerrada. Será mejor que vuelva y busque una llave."
+8 = "¡Genial, la llave encaja!"
+
+9 = "Me pregunto para qué será esta llave..."
+10 = "Esto debe ser el arsenal. Apuesto a que los guardias guardan la llave en sus pantalones."
+11 = "¡Encaja! ¡Ahora debería poder escapar!"
+
+12 = "Hmm... un helipuerto. ¿Quizás les envíen refuerzos en helicóptero?"
+13 = "Esto está demasiado vigilado. Tendré que hacerme con mucha ferretería si quiero largarme por aquí."
+
+14 = "¡Lo lograste! ¡Entra!"
+15 = "¡Sabía que podrías conseguirlo! ¡Es estupendo tenerte de nuevo!"

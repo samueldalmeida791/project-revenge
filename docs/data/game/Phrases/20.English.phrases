@@ -1,0 +1,26 @@
+# [phrase number],[language code] = "[text]"
+#
+# Language Codes:
+# 0 = English
+
+0 = "Escape from jail"
+1 = "The pigs did a raid on your house and put you away for life. Still, there ain't a jail made that you can't break out of."
+2 = "The guards have noticed you're gone and have set off the alarm. Drive to our garage in the East of the city, but watch out for the law!"
+
+3 = "You tripped the alarm! You've just made escaping about 10 times harder!"
+4 = "Psst! Over here!"
+5 = "I've been sent to pick open your cell. Make the most of it."
+
+6 = "This could come in handy."
+7 = "Damn! It's locked. I better go back and look for a key."
+8 = "Great! The key fits!"
+
+9 = "I wonder what this key is for?"
+10 = "This must be the weapon store. I bet the guards keep the key in their quarters."
+11 = "It fits! Now I should be able to fight my way out!"
+
+12 = "Hmm..a helipad. Perhaps reinforcements are sent in by helicopter?"
+13 = "It's too heavily guarded here. I'm going to have to get some serious fire power if I'm going to get out this way."
+
+14 = "You made it - come in!"
+15 = "I knew you could do it! It's great to have you back!"

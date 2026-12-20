@@ -1,0 +1,98 @@
+# [phrase number],[language code] = "[text]"
+#
+# Language Codes:
+# 0 = English
+
+0 = "Hari je u nevolji - idi pomogni mu."
+1 = "Ti si beskoristan, zna^ã to?"
+
+2 = "Tvoj cilj na ovom nivou je osvajanje 2000000 poena. Javi se na telefon za misije."
+
+3 = "Bo^äe moj! Gara^äa je upravo eksplodirala, a Hari je jo^ã uvek unutra - ubij podlaca koji je to uradio!"
+4 = "Ima^ã ga! Lepo - evo sto hiljada."
+5 = "Idiote jedan - pustio si ga da pobegne!"
+
+6 = "Jedan od mojih ortaka misli da nisi dorastao poslu, pa sam se opkladio s njim da mo^äe^ã da ubije^ã ^àetvoricu pandura za manje od tri minuta. Nemoj da me izneveri^ã."
+7 = "Jedan pao, tri preostala."
+8 = "To su dva ^äandara manje."
+9 = "Ti si ba^ã agresivan, a? Svi^âa mi se to."
+10 = "Dobar posao! Evo ti tvoj deo novca."
+12 = "Vreme je isteklo, jadni gubitni^àe - ko^ãtao si me petsto hiljada!"
+13 = "Izgleda da je moj ortak bio u pravu ^ãto je sumnjao u tebe. Ko^ãtao si me pola miliona!"
+
+14 = "Javi se na telefon."
+
+15 = "Ju^äno od vojne baze je Kvik-i-mart. Oplja^àkaj ga."
+16 = "To je to - sad idi po robu."
+17 = "Sjajno - sad vozi u D^äonovu gara^äu."
+18 = "Jednostavno nema^ã muda, zar ne?"
+19 = "Lepo ura^âeno. Evo ti tvoj deo - sto pedeset hiljada."
+20 = "Jednostavno nisi dovoljno brz."
+
+21 = "^Äandari su na tragu na^ãih radnji sa kolima - brzo pro^ãvrljaj okolo i gurni sva kola u more."
+22 = "Ok, sad ih izguraj u more."
+23 = "Sjajno! Sad idi sredi slede^áa."
+24 = "OK, evo ti pare."
+25 = "Idiote - trebalo je da ih gurne^ã u more! Ako ^äandari prona^âu bilo koji dokaz, li^àno ^áu se postarati da izvu^àe^ã deblji kraj."
+26 = "Kakvo sranje! Nisi uspeo da gurne^ã u more ni jedna jedina kola!"
+27 = "Beskorisni moronu!"
+28 = "Jednostavno nisi dovoljno brz!"
+
+29 = "Razneo si prokleti kamion!"
+30 = "Zar ba^ã ni^ãta ne mo^äe^ã da uradi^ã kako treba?"
+
+31 = "D^äimi je upravo ostavio ta^ãnu iza crkve. Idi pokupi je."
+32 = "^Ãta je u njoj?"
+33 = "Veruj mi, ne ^äeli^ã da zna^ã."
+34 = "Idiote jedan!"
+35 = "OK, sad je nosi u park na mesto gde treba da je ostavi^ã."
+36 = "Sad ^àekaj pik-ap, ali pazi da te ne vidi. Do^ái ^áe iz pravca jugoistoka."
+37 = "Moronu! Dozvolio si da te vidi!"
+38 = "Ubio si ga, idiote!"
+39 = "OK, evo ga pik-ap. Ne dozvoli da ti ispadne iz vida."
+40 = "Pustio si ga da pobegne!"
+41 = "Svaka ^àast! Evo novca."
+
+42 = "Bezbednosni sistem aktiviran. Ovo vozilo ^áe se samouni^ãtiti za deset sekundi."
+
+43 = "Jedan od mojih ortaka je upravo spazio takmaca kako vozi pik-ap blizu banke. Zbri^ãi ga."
+44 = "Ba^ã si zajebao stvar, zar ne?"
+45 = "Svaka ^àast! Vi^ãe ne^áe preuzeti nijedan na^ã posao. Izvoli novac."
+
+46 = "Upravo su nam javili da jedan od na^ãih rivala ima po^ãiljku droge u kamionu za sladoled na severu grada. Ukradi ga!"
+47 = "To je zamka! Kamion je tempiran da eksplodira za 55 sekundi ili ako poku^ãa^ã da pobegne^ã. Odvezi ga do Rejove gara^äe da se sredi."
+48 = "Presporo."
+49 = "Sjajno! Evo ti novac."
+50 = "Rekao sam ti da su vrata bila tempirana!"
+
+51 = "Vodi ra^àuna o sumnjivo parkiranim kolima. ^Àesto sadr^äe iznena^âenja - nekad dobra, nekad ne tako dobra."
+
+52 = "Neki od na^ãih rivala diluju u pustom podru^àju iza zgrada ju^äno od vojne baze. Zbri^ãi ih."
+53 = "Lepo - sad sredi ostale."
+54 = "Sjajno. Poslednji poku^ãava da pobegne - elimini^ãi ga."
+55 = "Dobro ura^âen posao."
+56 = "Pustio si ga da pobegne!"
+57 = "Jebeno si beskoristan!"
+58 = "Ove bande ne veruju jedna drugoj, pa pazi na njihovu podr^ãku. Te^ãko si naoru^äan, pa mo^äda ^äeli^ã da ih sredi^ã, po^äeljno, u vozilu koje mo^äe da izdr^äi nekoliko direktnih pogodaka."
+
+59 = "Pazi na pre^àice - nisu obavezno prikazane na karti."
+
+69 = "Gazda ^äeli da izbavi momke iz zatvora. Odvezi autobus sa isto^ànog parkinga do zatvora."
+70 = "Za dlaku, mali."
+71 = "Zar ni^ãta ne mo^äe^ã da uradi^ã kako treba?"
+72 = "OK, gazda je upravo izbavio ekipu. Pokupi ih pre kerova!"
+73 = "Prespor si! Policija je stigla i sve ih je pokupila!"
+74 = "OK, evo ih. Sa^àekaj da svi u^âu."
+75 = "^Ãta kog ^âavola namerava^ã? Vra^áaj se u autobus!"
+76 = "OK, sad prestani da se zeza^ã okolo!"
+77 = "Sjajno, sad ih vozi na sigurno mesto." 
+78 = "Budalo jedna! Dozvolio si da jedan od zatvorenika umre! To ti je trideset hiljada manje!"
+79 = "OK, sad ^àekaj da svi momci iza^âu."
+80 = "Hm, fenomenalno si zajebao stvari, zar ne? Nijedan nije pre^äiveo!"
+81 = "Lepo! Evo ti novac - sto pedest hiljada!"
+82 = "Nije toliko lo^ãe, upad u zatvor sa samo jednom ^ärtvom. Evo love - sto dvadeset hiljada."
+83 = "Kako si mogao da dozvoli^ã da dvojica od mojih najboljih ljudi poginu? Uzimam ti ^ãezdeset hiljada od nagrade - evo ti devedeset hiljada."
+84 = "Uspeo si da spase^ã samo dvojicu, nesposobno kopile! Dobija^ã samo ^ãezdeset hiljada!"
+85 = "Seronjo! Dozvolio si da umre ^àetvoro od pet ljudi! Zato ^ãto sam ^àovek od re^ài, plati^áu ti, ali dobija^ã samo trideset hiljada."
+
+400 = "Stvarno nisam mislio da ^áe neko uspeti ovo da sredi - svaka ^àast!"

@@ -1,0 +1,28 @@
+# [phrase number],[language code] = "[text]"
+#
+# Language Codes:
+# 0 = English
+
+0 = "Fuga dalla prigione"
+
+1 = "Quei porci hanno fatto una retata e ti hanno ingabbiato a vita. Comunque, non esiste prigione dalla quale tu non possa evadere."
+2 = "Le guardie si sono accorte che sei scappato e hanno dato l'allarme. Guida fino al nostro garage nella zona est della citta', ma occhio agli sbirri!"
+
+3 = "Hai fatto scattare l'allarme! Ora la tua fuga e' diventata 10 volte piu' difficile!"
+4 = "Hey! Di qua!"
+5 = "Mi hanno spedito ad aprirti la cella. Vedi di approfittarne."
+
+6 = "Questo potrebbe tornare utile."
+7 = "Maledizione! E' chiuso. Sara' meglio tornare indietro a cercare la chiave."
+8 = "Perfetto! E' la chiave giusta!"
+
+9 = "Chissa' a cosa serve questa chiave"
+10 = "Questa deve essere l'armeria. Sicuramente le guardie tengono la chiave nei loro alloggi."
+11 = "E' quella giusta! Adesso posso aprirmi la strada combattendo!"
+
+12 = "Hmm... un eliporto. Forse i rinforzi vengono mandati con l'elicottero?"
+13 = "Ci sono troppe guardie qui. Sara' meglio essere bene armato se voglio fuggire da questa parte."
+
+14 = "Ce l'hai fatta - entra!"
+15 = "Sapevo che ci saresti riuscito! E' un piacere riaverti tra noi!"
+

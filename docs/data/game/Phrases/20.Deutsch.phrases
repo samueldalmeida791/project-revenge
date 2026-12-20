@@ -1,0 +1,26 @@
+# [phrase number],[language code] = "[text]"
+#
+# Language Codes:
+# 0 = English
+
+0 = "Flucht aus dem Knast"
+1 = "Die Bullen haben dich bei einer Razzia in deinem Haus geschnappt. Doch bisher konnte dich noch kein Knast lange halten."
+2 = "Die Wachen bemerkten deine Flucht und haben Alarm gegeben. Komm' zu unserer Werkstatt im Osten der Stadt, aber achte auf die Gesetzesvertreter!"
+
+3 = "Leider gibt's jetzt Alarm! Nun wird die Flucht etwa zehnmal schwieriger!"
+4 = "Psst! Hier bin ich!"
+5 = "Ich wurde zu deiner Hilfe gesandt. Machen wir das Beste draus."
+
+6 = "Das passt mir in den Kram."
+7 = "Verdammt! Sie ist zu. Ich sollte lieber nach dem Schlüssel suchen."
+8 = "Hervorragend! Der Schlüssel passt!"
+
+9 = "Wozu dieser Schlüssel wohl sein mag?"
+10 = "Dies ist wohl die Waffenkammer. Ich denke, die Wachen haben den Schlüssel in ihren Quartieren."
+11 = "Er passt! Jetzt sollte ich mir den Weg freiballern!"
+
+12 = "Hmm..ein Hubschrauberlandeplatz. Wahrscheinlich werden Hilfstruppen per Hubschrauber gesandt?"
+13 = "Zu viele Wachen hier. Ich brauche ernsthaft mehr Feuerkraft, wenn ich hier rauskommen will."
+
+14 = "Du hast es geschafft - komm' rein!"
+15 = "Ich wusste, du schaffst es! Herrlich, dich wiederzusehen!"

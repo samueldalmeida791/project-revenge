@@ -1,0 +1,148 @@
+# last used phrase number = 23
+# [phrase number],[language code] = "[text]"
+#
+# Language Codes:
+# 0 = English
+
+0 = "So you fancy yourself as a driver, eh? Head to the concrete area to the south. You'll get there quicker if you drive. <Press RETURN/YELLOW/SQUARE to get in and out of vehicles.>"
+1 = "Nice one. <Every time you successfully complete a mission your bonus multiplier (the green number in the top-right of the screen) is incremented. It is reset if you die or get arrested.>"
+2 = "Can't you bloody well do anything right?"
+
+3 = "The boss wants you to be a getaway driver. Nick a car and then pick up Ron and Trey."
+4 = "Ok, now go and pick up Ron and Trey."
+
+5 = "You idiot! You killed Ron!"
+6 = "You moron! You nuked Trey!"
+
+7 = "Answer the phone"
+
+8 = "Take us to the bank."
+
+9 = "Glad you could make it!"
+
+10 = "Get back in the damn car!"
+
+11 = "Ok, now take the car to Harry's garage in the North-West of the city, and quit messing about!"
+
+12 = "Wait here!"
+
+13 = "Quit messing about and take us to the bank!"
+
+14 = "Stop here!"
+
+15 = "A runner has dumped a shipment of dope at the Western car park. It's in a yellow Mundaneo. Go pick it up."
+16 = "Ok, now take the car to Harry's garage in the North-West of the city."
+17 = "Ok, here's your cut."
+
+18 = "You're too bloody slow, kid."
+19 = "You screwed up, kid."
+
+20 = "Go nick a tank from the military base to the south-east of the city."
+21 = "Ok - now nuke everything you can. If you can get over 20,000 points in the next 60 seconds, I'll give you an extra fifty grand!"
+22 = "Nicely done - have an extra 50,000 points!"
+23 = "How the hell did you manage to blow up a tank?!?"
+
+24 = "Take us to Harry's garage."
+25 = "A job well done! Here's you're cut - a cool hundred and fifty grand!"
+26 = "Hurry up! There's only ten seconds left!"
+
+27 = "A large shipment has just been dumped in the central car park - go pick it up."
+28 = "Ok, now take it to Jon's garage as fast as you can. You'll have to jump the bridge to get there in time."
+29 = "Great job!"
+30 = "Go!"
+31 = "What the hell are you doing? Get back in the bus!"
+32 = "Aww, was it too tough for the little baby?"
+33 = "Looks like you've got what it takes, kid. Here's a hundred grand for your troubles."
+
+34 = "The boss wants you to take two taxis to Rob's garage in the middle of the city."
+35 = "Ok, now take it to Rob's garage."
+36 = "What the hell are you up to? Get back in a taxi, you worthless turd!"
+37 = "Great work - now go get another one."
+38 = "Nice one - here's your cut."
+
+39 = "A rival's been trying to expand into our territory, and has been stealing our best men in the process. The boss wants him dead. Go pick up the van filled with explosives to the east of the city and park it outside his house."
+40 = "Right, now park it outside the bastard's house."
+41 = "What the hell are you doing? Get back in the van!"
+42 = "Get the hell out of there - she's gonna blow!"
+43 = "You twat! You parked the van too far away from the house!"
+44 = "Oh yeah! Look at that baby burn! Don't ya just love getting payback? Anyway, here's ya cut."
+
+45 = "Ok, now stay in the damn car!"
+46 = "Where the hell are you going? Get back to the bank!"
+47 = "Right, now stay put and wait for Ron and Trey."
+
+48 = "Ok, because you're getting near the garage, I've stopped the bomb from blowing if you drop below 50 - but it'll still explode if you try to get out!"
+
+49 = "Get back to the pick up point!"
+50 = "Ok, now wait for Ron and Trey."
+51 = "There ain't much point in you being here if you're not going to bring the bloody car! Go and pick it up you moron!"
+
+52 = "The boss has just been tipped off that his right-hand man is working for the other side. Rob's just spotted him in the park - tail him, but be careful not to get spotted."
+53 = "Ok, he's on the move. Follow him to see where he goes, but remember to keep your distance!"
+54 = "You idiot - he spotted you!"
+55 = "You moron! He's dead!"
+56 = "You twat! You let him escape!"
+57 = "That's a rival's house he's just gone into! So the bastard IS stabbing us in the back! We'll have to sort him out."
+
+58 = "Ok, here's the deal. Two street gangs are trading to level their debts. Our snout tells us that there's over three hundred grand in the white Pug that they're guarding. If you can steal it, we'll split it with you 50-50."
+59 = "You fool! You let the pug get nuked!"
+60 = "One down, one to go!"
+61 = "Nice one - you got all the little gits! Have an extra twenty five grand for your troubles!"
+62 = "Nicely done!"
+63 = "Great move!"
+64 = "Bugger! They've spotted you - nick the car and get the hell out of there!"
+65 = "Great, now take it back to Rob's garage."
+66 = "What the hell are you up to? Get in the damn pug!"
+67 = "If you've finished messing about, take the car to Rob's garage."
+68 = "Nicely done! Here's your cut - a cool one hundred and fifty grand!"
+
+69 = "It's okay to walk up to the dummies and put the grenade down next to them as long as you're behind the white line by the time the grenade explodes."
+70 = "Drive carefully, because the car will slow down if it is badly damaged."
+71 = "People only have a 180 degree field of view, which means you can follow behind quite closely if you're careful."
+
+86 = "The boss wants to check if you're fast enough to be a getaway driver. Get in the Limo parked in the Western car park. <Press RETURN/YELLOW/SQUARE to get in and out of vehicles.>"
+87 = "Ok, now head to the first checkpoint. The timer will start then."
+88 = "Too slow. Head back to the start and try again. If possible, try using the handbrake to get round corners quicker. <You can do this by braking at the same time as turning.> If you want to give up, get out of the car and head back to the phones for more missions."
+
+89 = "Here's a hundred grand for your troubles. In fact, since you made it look so easy, have an extra twenty five thousand points."
+
+90 = "The boss has recieved a tip-off that one of his rivals is planning to assasinate him, so he wants an escort. Tail his red limo."
+91 = "Ok, now tail him. Remember to stay close and be on the look out for trouble."
+92 = "You moron - it's a good job the Limo was a decoy!"
+93 = "Shit, look out!"
+94 = "Nicely done. Here's one hundred and twenty five grand."
+95 = "You idiot! You lost him!"
+96 = "Hey kid! Come and help us out!"
+97 = "Thanks!"
+
+98 = "The KKK are holding a meeting in central park. The boss wants 'em all dead."
+99 = "Nice one - you wiped them all out! Have a hundred grand."
+100 = "Four down. Here's eighty grand."
+101 = "You only wiped out three of the bastard. Have sixty grand."
+102 = "Just two? God, you're pathetic. Here's forty grand."
+103 = "One?!? You only killed one?!? You're only getting twenty grand for that."
+104 = "You useless turd! You let them all escape!"
+105 = "You moron! You let one of them escape! I'm docking 20 grand from your reward."
+
+106 = "Welcome to Payback. Your target score for this level is 1,500,000 points. Answer the phones to get missions. Good luck."
+
+107 = "Ok, now nuke the bastards."
+108 = "Hah! You nuked him - nice one!"
+109 = "Beautiful, just beautiful! Look out for the pigs, though."
+110 = "Oh yeah, I'm enjoying this!"
+111 = "That's it, kill all the bastards - just one more left!"
+
+112 = "Ok, now open the crate and pick up the contents. <To open a crate, change your weapon to 'fists' (press '0') and walk up to the crate you wish to open, then press fire to open it. You can pick up the contents by walking over them.>"
+113 = "Ok, now shoot the dummies to the left. Stay behind the white line and don't use more than 20 shots to kill all the dummies. Each time you pull the trigger with the shotgun, two shots are fired simultaneously. <Change your current weapon to 'shotgun' by pressing '2'. Press the fire button to shoot.>"
+114 = "You're too close - if you nuke any of the targets now you won't get any points. Get back behind the line."
+115 = "Ok, now obliterate the targets."
+116 = "Nice one! Have 20,000 points."
+117 = "That one doesn't count because you were too close. Get behind the line."
+118 = "Now go open the next crate and pick up the contents."
+119 = "Ok, now nuke the dummies to the south. Stay behind the white line and don't use more than 6 grenades to kill all the dummies. <Change your current weapon to 'grenades' by pressing '4'. Press the fire button to throw a grenade - the longer you hold it down, the further you'll throw it.>"
+120 = "You took too many shots."
+121 = "Can't you do anything right?"
+122 = "You've finished the mission, but you didn't get all the targets, so you don't get the extra 25 grand."
+123 = "Since you managed to nuke every single target have an extra 25 grand!"
+
+400 = "I really didn't think anyone would figure out how to get this - well done!"

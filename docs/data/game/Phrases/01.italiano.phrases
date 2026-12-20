@@ -1,0 +1,96 @@
+# [phrase number],[language code] = "[text]"
+#
+# Language Codes:
+# 0 = English
+
+0 = "Harry è nei casini: corri ad aiutarlo."
+1 = "Sei un incapace, lo sai?"
+
+2 = "Il tuo obiettivo per questo livello è raggiungere 2.000.000 di punti. Rispondi al telefono per le missioni."
+
+3 = "Mio Dio! Il garage è appena saltato in aria ed Harry era dentro. Uccidi il bastardo responsabile!"
+4 = "L'hai preso, bel colpo! Eccoti cento bigliettoni."
+5 = "Idiota, hai permesso che scappasse!"
+
+6 = "Uno dei miei soci pensa che tu non sia adatto al lavoro, così ho scommesso che riusciresti a far fuori 4 sbirri in meno di 3 minuti. Non deludermi."
+7 = "Via uno, ancora altri tre."
+8 = "E sono due federali fuori gioco"
+9 = "Lo sai che hai una vera vena di violenza? Mi piaci."
+10 = "Bel lavoro! Questa è la tua parte di grana."
+12 = "Il tempo è scaduto, patetico fallito: mi sei appena costato 500 verdoni!" 
+13 = "Pare che il mio socio avesse ragione a dubitare di te. Mi hai fatto perdere mezzo milione!"
+
+14 = "Rispondi al telefono."
+
+15 = "C'è un Jet Market a sud della base dell'esercito. Ripuliscilo"
+16 = "Così. Adesso prendi l'incasso."
+17 = "Bene. Portala al garage di Jon."
+18 = "Le sfide non le sopporti proprio, vero?"
+19 = "Bel lavoretto. Ecco la tua fetta: 150 bei bigliettoni."
+20 = "Non sei stato abbastanza. svelto"
+
+21 = "Abbiamo i federali addosso al giro di macchine rubate: datti da fare e gettale in mare, svelto."
+22 = "Ok, ora scaraventala in acqua."
+23 = "Bravo! Ora la prossima."
+24 = "Ok, ecco i soldi."
+25 = "Idiota, dovevi gettarla in mare! Se i federali ci trovano sopra qualche prova ti assicuro che te la faccio pagare."
+26 = "Tu fottuto caprone! Non sei riuscito a gettarne in mare nemmeno una!"
+27 = "Idiota d'un incapace!"
+28 = "Non sei abbastanza svelto!"
+
+29 = "Hai fatto saltare quel dannato furgoncino!"
+30 = "La faresti UNA COSA giusta?"
+
+31 = "Jimmy ha appena mollato una valigetta dietro la chiesa. Vai a prenderla." 
+32 = "Che c'è dentro?"
+33 = "Fidati, è meglio che tu non lo sappia."
+34 = "Deficiente!"
+35 = "Ok, ora portala al punto di raccolta nel parco."
+36 = "Ora aspetta che la raccolgano, ma fai che non ti vedano. Arriveranno da sud-est."
+37 = "Idiota, ti sei fatto vedere!"
+38 = "Lo hai ucciso, cretino!"
+39 = "Ok, l'ha presa. Non perderlo di vista."
+40 = "L'hai lasciato scappare!"
+41 = "Bel lavoro! Tieni la grana."
+
+42 = "Sistema di sicurezza attivato. Questo veicolo si autodistruggerà fra 10 secondi."
+
+43 = "Un mio socio ha appena pescato un rivale a girare vicino alla banca. Eliminalo."
+44 = "Hai fatto un gran casino, non è vero?"
+45 = "Bel lavoro! Così non si immischierà mai più nelle nostre cose. Eccoti i soldi."
+
+46 = "Ci hanno appena informati che uno dei rivali ha un carico di droga in un furgoncino dei gelati nella zona nord. Vai e rubalo."
+47 = "È una trappola! Il furgoncino esploderà fra 55 secondi o se tenti di scendere. Portalo al garage di Ray e fallo disattivare."
+48 = "Troppo lento."
+49 = "Ottimo! Eccoti il premio per il pericolo corso."
+50 = "Te l'avevo detto che le porte erano manomesse!"
+
+51 = "Attento alle macchine parcheggiate in modo sospetto. Spesso contengono sorprese: alcune buone, altre mica tanto."
+52 = "Alcuni dei nostri concorrenti stanno combinando un affare dietro gli edifici a sud della base militare. Spazzali via."
+53 = "Bel colpo, adesso becca gli altri."
+54 = "Bravo. L'ultimo cerca di filarsela: eliminalo."
+55 = "Un lavoretto ben fatto."
+56 = "L'hai lasciato scappare!"
+57 = "Sei un fottuto incapace!"
+58 = "Queste bande non si fidano l'una dell'altra, perciò occhio alle loro scorte. Hanno molte più armi di te, perciò puoi tentare di investirle, magari con un veicolo abbastanza tosto da resistere a un paio di colpi."
+
+59 = "Fai attenzione alle scorciatoie: non sempre sono segnalate sulla mappa." 
+69 = "Il capo vuole far uscire dal carcere i ragazzi. Porta l'autobus dal parcheggio est alla prigione."
+70 = "Che disdetta, ragazzo"
+71 = "Non riesci a combinarne una!"
+72 = "Ok, il capo ha aperto la gattabuia. Fila laggiù prima che arrivino i maiali!"
+73 = "Troppo lento! La polizia li ha già beccati tutti!"
+74 = "Ok, ecco che arrivano. Aspetta che salgano tutti."
+75 = "Che diavolo fai? Rientra in quell'autobus!"
+76 = "Ok, ora piantala di perder tempo!"
+77 = "Bene, adesso portali al sicuro."
+78 = "Scemo! Uno dei ragazzi è morto per colpa tua. Tratterrò trenta bigliettoni dal tuo premio per questo!"
+79 = "Ok, ora aspetta che siano scesi tutti."
+80 = "Bene, hai fatto veramente un gran casino, lo sai? Non ne è sopravvissuto neanche uno!"
+81 = "Bel lavoro! Ecco i tuoi soldi: centocinquanta bei verdoni!"
+82 = "Niente male... un'evasione con una sola perdita. Eccoti il gruzzolo: centoventi bigliettoni."
+83 = "Come hai potuto lasciar morire due dei miei migliori uomini? Ti trattengo sessanta verdoni: eccotene novanta."
+84 = "Sei riuscito a riportare soltanto due uomini, bastardo incompetente! Ti darò solo sessanta bigliettoni."
+85 = "Lurido topo di fogna: ne hai fatti morire quattro su cinque! Sono un uomo di parola, perciò ti pago lo stesso. Ma avrai solo trenta bigliettoni."
+
+400 = "Sul serio, non pensavo che qualcuno potesse avere idea di come farcela: ben fatto!"

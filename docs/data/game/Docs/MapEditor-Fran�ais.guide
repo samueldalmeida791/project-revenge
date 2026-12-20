@@ -1,0 +1,209 @@
+@database MapEditor-French.guide
+@author   "James Daniels"
+@$VER     MapEditor-Français.guide 0.1 (10 January 2001)
+@SMARTWRAP
+
+
+@node MAIN "Contents"
+@{jcenter}@{par}
+@{b}I N S T R U C T I O N S   P O U R   L ' E D I T E U R   D E   C A R T E   D E   P A Y B A C K@{par}
+(c) Apex Designs 2001@{ub}@{par}
+@{par}
+@{jleft}Ce fichier contient les instructions sur la façon d'utiliser l'Editeur de Carte pour créer vos propres niveaux multijoueurs pour Payback. Cliquez sur un chapitre dans la liste ci-dessous.@{par}
+@{par}
+@{jcenter}
+@{"::" link "Copyright Information"           } Copyright Information           @{par}
+@{par}
+@{"::" link "Matériel requis"                 } Matériel requis                 @{par}
+@{par}
+@{"::" link "Pour commencer"                  } Pour commencer                  @{par}
+@{par}
+@{"::" link "Contrôles de l'editeur"          } Contrôles de l'éditeur          @{par}
+@{par}
+@{"::" link "Utiliser vos cartes dans le jeu" } Utiliser vos cartes dans le jeu @{par}
+@{par}
+@endnode
+
+
+@node "Copyright Information"
+@{jcenter}@{par}
+@{b}C O P Y R I G H T   I N F O R M A T I O N@{ub}@{par}
+@{par}
+
+@{jleft}L'Editeur de Carte, Payback, cette documentation et tout ce qu'il y a sur ou avec le CD de payback sont protégés. Ne les distribués pas - Le piratage tue les développements de nouveau logiciels.@{par}
+Les cartes produites avec cet éditeur sont librement distribuables. Si vous créez une carte basée sur un fichier existant vous devez obtenir la permission de l'auteur original avant de la distribuer. Vous ne devez pas faire de profit en vendant des cartes faites avec cet éditeur.
+S.V.P envoyez vos créations à payback.maps@apex-designs.net pour que nous puissions les mettre à disposition sur notre site web.@{par}
+@endnode
+
+
+@node "Matériel requis"
+@{jcenter}@{par}
+@{b}M A T E R I E L   R E Q U I S@{ub}@{par}
+@{par}
+@{jleft}Le matériel requis est le même que pour le jeu, principalement:@{par}
+@{b}Nécessaire:@{ub} 020 ou mieux, 16 Mo ou plus de mémoire RAM, AGA ou carte graphique.@{par}
+@{b}Recommandé:@{ub} 040 ou mieux, 16 Mo ou plus de mémoire RAM, AGA ou carte graphique.@{par}
+@{b}Supporté:@{ub} gamepad PSX et CD32.
+@endnode
+
+
+@node "Pour commencer"
+@{jcenter}@{par}
+@{b}P O U R   C O M M E N C E R@{ub}@{par}
+@{par}
+@{jleft}L'Editeur de Carte Payback vous permet de créer de nouvelles villes pour Payback.
+Pour le moment vous ne pouvez utiliser ces villes qu'en mode multijoueurs.
+S'il y a suffisamment de demandes pour ajouter des missions mode un joueur, j'ajouterai ce support
+- malgré tout gardez à l'esprit qu'ajouter des missions du mode un joueur sera beaucoup plus compliqué que de faire des cartes multijoueurs.
+S.V.P envoyez-moi un couriel à james.daniels@apex-designs.net si vous êtes toujours intéressé.@{par}
+
+Toutes les cartes perso devraient être gardées dans le tiroir "UserMaps" de votre installation de PayBack.
+Vous ne devez pas les copier dans le tiroir "Maps" - Celui-ci contient les cartes du mode un joueur et elles ne doivent pas être altérées.@{par}
+
+Chaque ville dans PayBack est une grille de 127x128 @{b}carré@{ub}s. Chaque @{b}carré@{ub}s a 3 @{b}cube@{ub}s empilés dessus.
+Chaque @{b}cube@{ub} à plusieurs propriétés comme leur hauteur (ce qui veux dire que techniquement c'est un cuboïde :), ou bien il est penché (ce qui veut dire que techniquement ce n'est pas seulement un cuboïde :), ou encore si vous pouvez le voir ou pas.
+Puisqu'il y a toujours trois @{b}cube@{ub}s sur chaque @{b}carré@{ub}, changer la hauteur du @{b}cube@{ub} du bas affectera la position de tous les @{b}cube@{ub}s qu'il reste au dessus.@{par}
+
+Comme le jeu est concerné, chaque @{b}cube@{ub} a 5 @{b}face@{ub}s (puisque la face du bas n'est jamais vue) - appelées Haut, Nord, Est, Sud et Ouest. Chaque @{b}face@{ub} a plusieurs propriétés comme désactivée, alpha-chanel, genlock ou mappée et si elle est retournée ou pas.@{par}
+
+L'Editeur de Carte est primitif et il éditera toujours la même carte, principalement 'UserMaps/Test.#?', où '#?' peut être 'map', 'mini', 'route' ou 'thunb'.
+Une fois votre carte terminée vous devez renommer le fichier 'Test.#?' dans le tiroir 'UserMaps' en un nom plus approprié.
+Inversement si vous voulez éditer une carte existante vous devez d'abord la renommer en 'Test.#?'.@{par}
+
+L'Editeur de carte utilisera le mode d'écran et le language que vous avez choisi pour le jeu.
+Pour cette raison vous devez lancer le jeu en premier, sinon l'Editeur de Carte peut ne pas fonctionner correctement.@{par}
+
+Vous devez maintenant lire @{"Contrôles de l'éditeur" link "Contrôles de l'editeur"}.@{par}
+@endnode
+
+
+@node "Contrôles de l'editeur"
+@{jcenter}@{par}
+@{b}C O N T R O L E S   D E   L ' E D I T E U R@{ub}@{par}
+@{par}
+@{par}
+@{jleft}Note: Vous devriez lire @{"Pour commencer" link "Pour commencer"} avant de lire ce chapitre.@{par}
+@{par}
+@{par}
+@{jcenter}@{b}CONTROLES GENEREAUX@{ub}@{par}
+(Ces contrôles affectent la carte entière.)@{par}
+@{par}
+@{jleft}
+@{b}Mouvements de la souris (sans boutons)@{ub}  -  Déplace vwe/curseur. (Le curseur est toujours au centre de l'écran à moins qu'une région soit sélectionnée.)@{par}
+@{par}
+@{b}Mouvements de la souris + Bouton droit@{ub}  -  Zoom dedans/dehors (souris haut/bas)@{par}
+@{par}
+@{b}Mouvements de la souris + Bouton gauche@{ub}  -  Sélectionne une région. garder le bouton gauche enfoncé et appuyer sur Q ou A permet aux cubes empilés d'être sélectionnés.
+Cliquer le bouton gauche une fois de plus désélectionnera région marquée et libèrera le curseur.@{par}
+@{par}
+@{b}L@{ub}  -  Charge la carte 'test.#?'.@{par}
+@{par}
+@{b}V@{ub}  -  Sauve la carte 'test.#?'. Notez que le programme ne demande pas de confirmation avant de remplacer le fichier, donc soyez prudent de ne pas effacer une carte que vous désirez conserver.@{par}
+@{par}
+@{b}N@{ub}  -  Efface la carte en cours. Notez que le programme ne demande pas de confirmation avant d'effacer.@{par}
+@{par}
+@{b}Esc@{ub}  -  Quitte le programme. Notez que le programme ne demande pas de confirmation.@{par}
+@{par}
+@{b}Z@{ub}  -  Nuit activée/désactivée. Toutes les textures sont assombries quand la nuit est activée.
+Notez que le chargement des nouvelles textures peut prendre du temps.@{par}
+@{par}
+@{b}X@{ub}  -  Change la météo (normal, neige, pluie). Ignorée en mode multijoueurs et non vu dans l'Editeur de Carte.
+La pluie n'apparaîtra que dans le premier niveau du mode un joueur.@{par}
+@{par}
+@{b}Q@{ub}  -  Déplace le curseur vers le haut(se rapproche de la caméra).@{par}
+@{par}
+@{b}A@{ub}  -  Déplace le curseur vers le bas(s'éloigne de la caméra).@{par}
+@{par}
+@{b}C@{ub}  -  Copie la région sélectionnée dans le presse papier.@{par}
+@{par}
+@{b}P@{ub}  -  Colle le presse papier.@{par}
+@{par}
+@{b}R@{ub}  -  mode routing activé/désactivé. les informations du mode routing sont utilisées par les voitures de police pour vous pourchasser - Sans elles ils conduiront irrégulièrement.
+Elles doivent refléter les agencements du réseau routier. Non utilisées dans le mode multijoueurs. Les contrôles dans le routing mode sont:@{par}
+  @{b}Return@{ub}  -  Sélectionne le node le plus proche.@{par}
+  @{b}n@{ub}  -  Ajoute un nouveau node et le sélectionne.@{par}
+  @{b}l@{ub}  -  Ajoute un lien entre le node sélectionné et le node actuellement le plus proche.@{par}
+  @{b}d@{ub}  -  Efface le node sélectionné.@{par}
+  @{b}1/2/3/4@{ub}  -  efface le lien spécifié.@{par}
+@{par}
+@{jcenter}@{b}CONTROLES DU CUBE@{ub}@{par}
+(Ces contrôles affectent seulement le(s) cube(s) actuellement sélectionné(s).)@{par}
+@{par}
+@{jleft}
+@{b}Return@{ub}  -  Change la pente du cube. Peut être:
+"Off" (le cube est invisible),
+"Flat" (le cube est normal),
+"Vert" (le haut du cube penche verticalement),
+"Horiz" (le haut du cube penche horizontallement),
+"RVert" (le haut du cube penche verticalement (inversé)),
+"RHoriz" (le haut du cube penche horizontalement (inversé)).@{par}
+@{par}
+@{b}W@{ub}  -  Augmente la hauteur actuelle du cube valeur 'height1'. Si la pente du cube est réglée sur "Off" ou "Flat", ceci détermine la hauteur du cube.
+Si elle est réglée sur autre chose, ceci détermine la hauteur d'une des fins du cube@{par}
+@{par}
+@{b}S@{ub}  -  Diminue la hauteur actuelle du cube valeur 'height1'. Si la pente du cube est réglée sur "Off" ou "Flat", ceci détermine la hauteur du cube.
+Si elle est réglée sur autre chose, ceci détermine la hauteur d'une des fins du cube@{par}
+@{par}
+@{b}E@{ub}  -  Augmente la hauteur actuelle du cube valeur 'height2'. Si la pente du cube est réglée sur "Off" ou "Flat", ceci est ignoré.
+Si elle est réglée sur autre chose, ceci détermine la hauteur d'une des fins du cube@{par}
+@{par}
+@{b}D@{ub}  - Diminue la hauteur actuelle du cube valeur 'height1'. Si la pente du cube est réglée sur "Off" ou "Flat", ceci est ignoré.
+Si elle est réglée sur autre chose, ceci détermine la hauteur d'une des fins du cube@{par}
+@{par}
+@{b}F1@{ub}  -  Détermine si les piétons marchent sur ce carré.@{par}
+@{par}
+@{b}F2/F3/F4/F5@{ub}  -  Détermine le flux du trafic nord/est/sud/ouest. Assurez-vous de régler la conduite à gauche sinon les portes des voitures s'ouvriront du mauvais coté.@{par}
+@{par}
+@{b}F6@{ub}  -  Toggle drone traffic straight on.@{par}
+@{par}
+@{b}F7@{ub}  -  Règle des 'paramètres spéciaux' pour le carré. Changer le contenue des caisses, séquence des feux rouges, points de départ (Assurez-vous de placer 4 points de départ, cela ne marchera pas correctement si les piétons peuvent marcher sur ce carré
+ (réglez avec F1)) et les numéros de référence des téléphones (inutile en mode multijoueurs).@{par}
+@{par}
+@{b}F8@{ub}  -  Change les objets de la scène sur le carré sélectionné (càd. arbres, téléphones, caisses, etc.). Le passage piéton apparaît deux fois - assurez-vous d'utiliser la première variante car les autres ne flasheront pas.@{par}
+@{par}
+@{b}F9/F10@{ub}  -  Tourne la scène sens des aiguilles/sens inverse.@{par}
+@{par}
+@{b}B@{ub}  -  Détermine si la police doit placer des barrages sur ce carré (inutilisé en mode multijoueurs).@{par}
+@{par}
+@{par}
+@{jcenter}@{b}CONTROLES DES FACES@{ub}@{par}
+(Ces contrôles affectent seulement la(es) face(s) sélectionnée(s).)@{par}
+@{par}
+@{jleft}
+@{b}1/2/3/4/5@{ub}  -  Sélectionne la face Haut/Nord/Est/Sud/Ouest du cube courant.@{par}
+@{par}
+@{b}T@{ub}  -  Sélectionne la texture de la face courante. Ceci montre les vignettes de toutes les textures disponibles.
+Utilisez la souris pour naviguer dans les images, et cliquez avec le bouton gauche pour sélectionner une nouvelle texture.
+Cliquez avec le bouton droit pour annuler.@{par}
+@{par}
+@{b}Y@{ub}  -  Change le type de face, possibilités:
+"Off" (la face est désactivée),
+"Normal" (la face est active),
+"Genlocked" (la face est active, la couleur 0 sera transparente),
+"Alpha" (la face est active, toute la texture est transparente à 50%, cela ne fonctionne que pour les faces 'haut'),
+"Reflect" (la face est active, la texture est utilisée comme diffusion map, cela change si la texture est appelée '#Water.chunky').@{par}
+@{par}
+@{b}F@{ub}  -  inverse la texture gauche-droite. La texture 'haut' devrait toujours être inversée (elles le sont par défaut) car sinon les textures ne seront pas rendues correctement.@{par}
+@{par}
+@endnode
+
+
+@node "Utiliser vos cartes dans le jeu"
+@{jcenter}@{par}
+@{b}U T I L I S E Z   V O S   C A R T E S   D A N S   L E   J E U@{ub}@{par}
+@{par}
+@{jleft}Au démarrage, le jeu vérifie automatiquement le tiroir 'UserMaps' pour trouver des fichiers '.map'. Tout fichiers trouvés est automatiquement sélectionnable dans l'écran de configuration du mode 'Multijoueurs'.
+La seule exception est le fichier 'test.map', qui est automatiquement écarté.
+Donc la procédure pour tester vos cartes dans le jeu est:@{par}
+@{par}
+@{b}1)@{ub} Savez votre nouvelle carte dans l'Editeur de Carte (appuyez sur 'v'). Ceci écrit 'test.map', 'test.mini' et 'test.thumb'.@{par}
+@{b}2)@{ub} Quittez l'Editeur de Carte (appuyez sur la touche Esc).@{par}
+@{b}3)@{ub} Utilisez le shell ou un gestionnaire de fichiers pour faire une copie de 'test.#?' avec un nouveau nom. Si vous utilisez le shell pour réaliser cette opération, vous devrez sans doute taper:@{par}
+  cd [Payback install dir - càd "dh0:Games/Payback"]@{par}
+  copy UserMaps/test.map "UserMaps/Ma Carte.map"@{par}
+  copy UserMaps/test.mini "UserMaps/Ma Carte.mini"@{par}
+  copy UserMaps/test.thumb "UserMaps/Ma Carte.thumb"@{par}
+@{b}4)@{ub} Lancer Payback comme d'habitude. Démarrez une nouvelle partie (ou chargez en une existante) et commencez un match multijoueurs. Vous devriez pouvoir choisir votre carte, qui s'appellera 'Ma carte'. Si vous voulez l'appeler autrement il vous faudra renommer les fichiers avec le nom que vous désirez.@{par}
+@{par}
+@{b}amusez-vous bien et n'oubliez pas de renvoyer vos cartes à payback.maps@apex-designs.net comme ça nous pourrons les mettre sur notre site web pour que le reste du monde les voie!@{ub}@{par}
+@endnode

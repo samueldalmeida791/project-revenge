@@ -63,8 +63,31 @@
   </div>
 </div>
 
+<script>
+// Synchronous XHR fetch for the WASM VFS streaming.
+// Called from Rust via wasm-bindgen. Returns Uint8Array or null on 404.
+window.fetchFileSync = function(path) {
+  try {
+    const xhr = new XMLHttpRequest();
+    xhr.open('GET', path, false);  // synchronous
+    xhr.overrideMimeType('text/plain; charset=x-user-defined');
+    xhr.send(null);
+    if (xhr.status !== 200) return null;
+    const data = xhr.responseText;
+    const bytes = new Uint8Array(data.length);
+    for (let i = 0; i < data.length; i++) {
+      bytes[i] = data.charCodeAt(i) & 0xff;
+    }
+    return bytes;
+  } catch (e) {
+    console.error('fetchFileSync error:', path, e);
+    return null;
+  }
+};
+</script>
+
 <script type="module">
-import init, { vfs_load, start } from "./payback.js?v=fbca56680a7d";
+import init, { vfs_load, start } from "./payback.js?v=35861da836f5";
 
 const msg = document.getElementById("msg");
 const fill = document.getElementById("fill");
@@ -124,15 +147,9 @@ function releaseKey(name) {
   }
 }
 
-function releaseAll() {
-  for (const code of pressed) keyEvent('keyup', code);
-  pressed.clear();
-}
-
 if (isTouch) {
   document.getElementById('touch-ui').classList.add('active');
 
-  // Virtual joystick
   const zone = document.getElementById('joystick-zone');
   const base = document.getElementById('joystick-base');
   const knob = document.getElementById('joystick-knob');
@@ -190,7 +207,6 @@ if (isTouch) {
   zone.addEventListener('touchend', endJoy, { passive: false });
   zone.addEventListener('touchcancel', endJoy, { passive: false });
 
-  // Action buttons
   const btnDefs = [
     ['btn-fire', 'fire'], ['btn-action', 'action'],
     ['btn-jump', 'jump'], ['btn-menu', 'menu'],
@@ -212,13 +228,13 @@ if (isTouch) {
   }
 }
 
-// ---- Game bootstrap ----
+// ---- Game bootstrap: load manifest only, stream files on demand ----
 try {
-  msg.textContent = "Loading the game...";
-  await init({ module_or_path: "./payback_bg.wasm?v=fbca56680a7d" });
+  msg.textContent = "Loading...";
+  await init({ module_or_path: "./payback_bg.wasm?v=35861da836f5" });
+  // Only fetch the manifest (file list), not the full data pack.
   const manifest = await (await fetch("data/payback.json?v=e1325fdb4fc7")).text();
-  const pak = await fetchBytes("data/payback.pak?v=e1325fdb4fc7", "Loading the game data");
-  vfs_load(manifest, pak);
+  vfs_load(manifest, new Uint8Array(0));
   const go = () => {
     status.remove();
     document.getElementById("payback").focus();

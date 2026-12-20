@@ -1,0 +1,151 @@
+# last used phrase number = 23
+# [phrase number],[language code] = "[text]"
+#
+# Language Codes:
+# 0 = English
+
+0 = "Comme ça tu as envie d'être chauffeur hein? Dirige-toi vers la place en béton au sud. Tu y seras plus vite en bagnole. <Appuies sur ENTREE/JAUNE/CARRE pour monter et descendre des véhicules>"
+1 = "Joli. <A chaque mission brillamment réussie ton multiplicateur de bonus (le nombre vert en haut à droite de l'écran) est incrémenté. Il est remis à 0 si tu meurs ou si tu es arrêté.>"
+2 = "Tu ne fais décidément rien comme il faut?"
+
+3 = "Le patron veut que tu sois pilote. Piques une caisse et emmènes Ron et Trey."
+4 = "Ok, Maintenant emmènes Ron et Trey."
+
+5 = "Imbécile! Tu viens de buter Ron!"
+6 = "Quel naze! Tu as atomisé Trey!"
+
+7 = "Répond au téléphone"
+
+8 = "amènes-nous à la banque."
+
+9 = "Heureux que tu ais pu le faire!"
+
+10 = "Remonte dans cette fichue voiture!"
+
+11 = "Ok, maintenant emmène la caisse au garage de Harry au Nord Ouest de la ville, et ne perd pas de temps!"
+
+12 = "Attends ici!"
+
+13 = "Arrête de perdre ton temps et conduits nous a la banque!"
+
+14 = "arrête-toi ici!"
+
+15 = "Une rumeur c'est répandu au sujet d'une vente de dope au parking Western. La came est dans une Mandaneo jaune. Vas la chercher."
+16 = "Ok, maintenant emmène la caisse au garage de Harry au Nord Ouest de la ville."
+17 = "Bien voici ta part."
+
+18 = "Hé! gamin, passe la seconde."
+19 = "Tu as tout gâché, fiston."
+
+20 = "Va piquer un tank à la base militaire du sud-est de la ville."
+21 = "Ok - défonce tout ce que tu peux. Si tu attrapes plus de 20 000 points, dans les 60 prochaines secondes. Je te donnerai 50 000 billets en rabe!"
+22 = "Pas mal - voila 50 000 points de plus!"
+23 = "Bordel mais comment t'es tu débrouillé pour faire sauter un tank?!?"
+
+24 = "conduit-nous au garage de Harry."
+25 = "Un boulot rondement mené! Voici ta part - un joli pactole de 150 000 de dollars!"
+26 = "Magne! Il ne reste que 10 secondes!"
+
+27 = "Un gros chargement a été déposé au parking central - Part le récupérer."
+28 = "Ok, maintenant porte le au garage de Jon aussi vite que possible. Tu devras sauter le pont pour être là bas à temps."
+29 = "Bon boulot!"
+30 = "Go!"
+31 = "Putin qu'est-ce tu fous? Retourne dans le bus!"
+32 = "Aww, était-ce trop dur pour le petit bébé?"
+33 = "Looks like you've got what it takes, kid. Here's a hundred grand for your troubles."
+33 = "On voit que tu en as dans le ventre, fiston Voila 100 000 billets pour ta peine."
+
+34 = "Le patron veut que tu amènes deux taxis au garage de Rob au centre de la ville."
+35 = "Bon, maintenant amènes le au garage de Rob."
+36 = "Qu'est-ce que tu fous ? Reviens dans un taxi, pauvre merde!"
+37 = "Bon travail - part en chercher un autre."
+38 = "Bien joué - Voila ta part."
+
+39 = "Un rival tente de s'étendre sur notre territoire, et a corrompu nos meilleurs hommes en place. Le Boss veut sa peau. Prend le fourgon rempli d'explosifs à l'Est de la ville et gare le devant sa piaule."
+40 = "Impec, maintenant gare le devant la turne de ce bâtard."
+41 = "Qu'est-ce que tu fous? Remonte dans le camion!"
+42 = "casse-toi de là - ça va péter!"
+43 = "Crétin! Tu as garé le van trop loin de la maison!"
+44 = "Oh ouai! Regarde ce spectacle! Ca ne te suffit pas? De toute façon voila ta part."
+
+45 = "Ok, reste dans cette satanée caisse!"
+46 = "Putin mais où va-tu? Retourne dans la banque!"
+47 = "Bon, reste là et attend Ron et Trey."
+
+48 = "Ok parce que tu t'approche du garage, j'ai arrêté la bombe si tu reste à moins de 50 - mais elle explose si tu essaies de t'éloigner!"
+
+49 = "Retourne au point de rendez-vous!"
+50 = "Ok, attend Ron et Trey."
+51 = "Tu n'as rien à foutre ici si tu n'as pas cette foutue bagnole! File la chercher idiot!"
+
+52 = "Le Patron vient juste d'être informé que son bras droit travail pour l'autre camp. Rob vient juste de l'apercevoir dans le parc - Prend le en filature, mais prend garde à ne pas te faire voir."
+53 = "Ok, il est en route. Suis le pour voir où il va, mais souviens-toi de garder tes distances!"
+54 = "Quel naze - Il t'a repéré!"
+55 = "Crétin! Il est raide!"
+56 = "Quel con! Il t'a échappé!"
+57 = "C'est dans une maison rivale qu'il vient de rentrer! Donc ce bâtard EST en train de nous poignarder dans le dos! Nous devons le neutraliser."
+
+58 = "Ok, voici le marché. Deux gangs de rue font du business pour niveler leurs dettes. Notre indique nous a dit qu'il y avait plus de 300 mille dollars dans la Pug blanche qu'ils gardent. Si tu peux la piquer, on fera  50, 50."
+59 = "Imbécile! Tu as laissé la Pug s'atomiser!"
+60 = "un de moins, reste plus qu'un!"
+61 = "Joli - Tu as eu toute la petite vermine. Voici 25 000 dollars pour ta peine!"
+62 = "Pas mal!"
+63 = "Bien joué!"
+64 = "Pauvre con! Ils t'ont repéré - Pique la caisse et casse toi de là!"
+65 = "Bien, maintenant ramène la au garage de Rob."
+66 = "Qu'est-ce que tu fous bordel? Entre dans cette fichue Pug!"
+67 = "Quand t'auras fini de rien faire, amène la voiture au garage de Rob."
+68 = "Pas mal! Voici ta part - un petit magot de 150 000!"
+
+69 = "It's okay to walk up to the dummies and put the grenade down next to them as long as you're behind the white line by the time the grenade explodes."
+69 = "C'est bon marche jusqu'au crétins et déposer la grenade à coté du moment que tu reste derrière la ligne blanche au moment où elle explose."
+70 = "Soit prudent, car la voiture sera moins rapide si elle est trop endommagée."
+71 = "Les gens on un champ de vision de seulement 180°, donc tu peux les suivre d'assez près si tu es prudent."
+
+86 = "Le boss veut s'assurer que tu conduis suffisamment vite pour être passeur. Monte dans la Lima garée dans le parc de l'Ouest. <Appuyez sur ENTREE/JAUNE/CARRE pour monter et descende des véhicules>"
+87 = "Ok, dirige-toi vers le premier point de contrôle. Le chrono commencera à ce moment la."
+88 = "Tu es trop lent. Retourne au point de départ et réessaye. Utilise si possible le frein à main pour prendre les angles plus rapidement. <Tu peux faire ce freinage en tournant.> Si tu veux abandonner, descend de la voiture dirige toi vers un téléphone pour prendre d'autres missions."
+
+89 = "Voici 100 000 dollars pour le dérangement. En fait puisque tu l'as fait si facilement, voila 25 000 points de bonus."
+
+90 = "Le patron a reçu un tuyau comme quoi un de ces rivaux prévoirai de le descendre, donc il veut une escorte. Suis sa limousine rouge."
+91 = "Ok, maintenant file-le. Souvient toi de rester près de lui et d'être aux agais du moindre problème."
+92 = "Pauvre con -  c'est du bon boulot la Limousine était un leurs!"
+93 = "Merde, fais gaffe!"
+94 = "Bien vu. Tiens 125 000 dollars."
+95 = "Imbécile tu l'as perdu!"
+96 = "Hey fiston! viens donc nous aider!"
+97 = "Merci!"
+
+98 = "Le KKK tient un meeting dans le parc du centre. Le patron veut tous les voir mort."
+99 = "Joli - Tu les as tous liquidés! Reçois 100 000 dollars."
+100 = "4 à terre, Voila 80 000 Dollars."
+101 = "Tu n'as explosé que trois de ces bâtards. Reçois 60 000 Dollars."
+102 = "Seulement deux? Mon dieu tu es pathétique. Tiens 40 000."
+103 = "Un?!? Tu n'en as butté qu'un?!? Tu n'auras que 20 000 pour ça."
+104 = "Tu n'es d'aucune utilité blaireau! Tu les as tous laissé filer!"
+105 = "Crétin! Tu en as laissé un s'échapper! Je garde 20 000 dollars sur ta paye."
+
+106 = "Bienvenue dans PayBack. Ton score a atteindre pour ce niveau est de 1 500 000 points. Répond au téléphone pour avoir les missions. Bonne chance."
+
+107 = "Ok, maintenent explose les bâtards."
+108 = "Hah! Tu l'as atomisé - joli!"
+109 = "Magnifique, vraiment magnifique! Fais attention aux connards quand même."
+110 = "Oh yeah, j'adore ça!"
+111 = "C'est ça, descend tous les bâtards - plus qu'un!"
+
+112 = "Ok, maintenant ouvre la caisse et prend ce qu'il contient. <Pour ouvrir une caisse, change ton arme jusqu'au 'poing' (appuie sur '0') et marche jusqu'à la caisse à ouvrir, et appuie sur le tir. Tu peux prendre les objets en marchant par-dessus.>"
+113 = "Ok, maintenant tire les idiots sur la gauche. Reste derrière la ligne blanche et n'utilise pas plus de 20 balles pour les tuer tous. Chaque fois que tu appuies sur la détente avec le fusil, deux balles sont tirées simultanément. >Change ton arme pour le 'fusil' en appuyant sur '2'. Appuie sur le tir pour tirer.>"
+114 = "Tu es trop près - si tu détruis une des cibles maintenant, tu n'obtiendras aucun points. Retourne derrière la ligne."
+115 = "Ok, maintenant rase toutes les cibles."
+116 = "Joli! Voila 20 000 points."
+117 = "Celle la ne compte pas car tu étais trop près. Place-toi derrière la ligne."
+118 = "Maintenant va ouvrir la prochaine caisse et prend ce qu'il y a dedans."
+119 = "Ok, maintenant dégomme les pantins aux sud. Reste derrière la ligne blanche et n'utilise pas plus de 6 grenades pour les tuer tous. <Sélectionne 'grenades' en appuyant sur '4'. Appuies sur le tir pour lancer les grenades - Au plus tu reste appuyé sur le bouton au plus loin tu les lanceras.>"
+120 = "Tu as utilisé trop de tirs."
+121 = "Arriveras-tu à faire quelque chose?"
+122 = "Tu as fini la mission, mais tu n'as pas eu toutes les cibles, donc tu n'as pas les 25 000 dollars de bonus."
+123 = "Puisque tu as réussi à atomiser chaque cible, reçois 25 000 dollars!"
+
+400 = "Je ne pensais vraiment pas que quelqu'un puisse trouver comment avoir ceci - excellent!"
+

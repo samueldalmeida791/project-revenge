@@ -1,0 +1,26 @@
+# [phrase number],[language code] = "[text]"
+#
+# Language Codes:
+# 0 = English
+
+0 = "Pobegni iz zapora"
+1 = "Policija je preiskala tvojo hi^¹o in te dosmrtno zaprla v je^èo. Toda ni je je^èe, iz katere ti ne bi mogel pobegniti."
+2 = "Varnostniki so opazili, da si u^¹el, in so spro^¾ili alarm. Odpelji se v na^¹o gara^¾o na vzhodu mesta, a pazi na predstavnike zakona!"
+
+3 = "Spro^¾il si alarm! S tem si si pobeg ote^¾il za desetkrat!"
+4 = "Psst! Semkaj!"
+5 = "Poslali so me, da ti odklenem celico. Izkoristi to."
+
+6 = "To bi lahko bilo priro^èno."
+7 = "Prekleto! Zaklenjeno je. Najbolje bo, da poi^¹^èem klju^è."
+8 = "Odli^èno! Klju^è je pravi!"
+
+9 = "^Èemu je namenjen ta klju^è?"
+10 = "To je najbr^¾ skladiš^èe oro^¾ja. Prepri^èan sem, da imajo varnostniki klju^è v svojih prostorih."
+11 = "Ustreza! Sedaj si bom lahko izboril pot ven!"
+
+12 = "Hmm... helikoptersko pristajali^¹^èe. Mogo^èe bodo okrepitve poslali s helikopterjem."
+13 = "Tu je preve^è varnostnikov. Nujno bom potreboval oro^¾je, ^èe ho^èem pobegniti tu."
+
+14 = "Uspelo ti je - vstopi!"
+15 = "Vedel sem, da ti bo uspelo! Veseli smo, da si se vrnil!"

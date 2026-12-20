@@ -1,0 +1,98 @@
+# [phrase number],[language code] = "[text]"
+#
+# Language Codes:
+# 0 = English
+
+0 = "Harry's in trouble - go help him out."
+1 = "You're useless, you know that?"
+
+2 = "Your target for this level is 2,000,000 points. Answer the phones for missions."
+
+3 = "My God! The garage just blew up, with Harry still inside - kill the sod who did it!"
+4 = "You got him! Nice one - here's a hundred grand."
+5 = "You idiot - you let him escape!"
+
+6 = "One of my associates doesn't think you're up to the job, so I bet him that you could kill 4 cops in less than 3 minutes. Don't let me down."
+7 = "One down, three to go."
+8 = "That's two feds out the picture."
+9 = "You've got a real violent streak, haven't you? I like that."
+10 = "Good job! Here's your share of the dough."
+12 = "Time's up, you pathetic looser - you just cost me 500 grand!"
+13 = "Looks like my associate was right to doubt you. You just cost me half a million!"
+
+14 = "Answer the phone"
+
+15 = "There's a Quik-e-mart south of the army base. Ram-raid it."
+16 = "That's it - now go get the stuff."
+17 = "Great - now take it to Jon's garage."
+18 = "You just can't take the heat, can you?"
+19 = "Nicely done. Here's your cut - a cool 150 grand."
+20 = "You just ain't fast enough."
+
+21 = "The feds are onto our car scam - get round here fast and dump all the cars in the sea."
+22 = "Ok, now dump it in the sea."
+23 = "Great! Now go get the next one."
+24 = "Ok, here's your money."
+25 = "You idiot - you were supposed to dump it in the sea! If the feds find any evidence on it, I'll make sure you take the rap."
+26 = "This blows rabid goats! You failed to dump a single car in the sea!"
+27 = "You useless moron!"
+28 = "You're just not fast enough!"
+
+29 = "You blew up the damned van!"
+30 = "Can't you do ANYTHING right?"
+
+31 = "Jimmy's just dropped a briefcase behind the church. Go pick it up."
+32 = "What's in it?"
+33 = "Trust me, you don't wanna know."
+34 = "You idiot!"
+35 = "Ok, now take it to the drop off point in the park."
+36 = "Now wait for the pickup, but don't let him see you. He'll be coming from the South-East."
+37 = "You moron! You let him see you!"
+38 = "You killed him, you idiot!"
+39 = "Ok, he's made the pickup. Don't let him out of your sight."
+40 = "You let him escape!"
+41 = "Good job! Here's the dough."
+
+42 = "Security system activated. This vehicle will self destruct in 10 seconds."
+
+43 = "One of my associates has just spotted a competitor driving a pickup truck near the bank. Wipe him out."
+44 = "You really screwed that up, didn't you?"
+45 = "Good job! He won't be taking any of our business again. Here's your money."
+
+46 = "We've just been tipped off that one of our rivals has a drug shipment in an ice cream van in the north of city. Steal it."
+47 = "It's a set-up! The van's rigged to explode in 55 seconds or if you try to get out. Take it to Ray's garage and get it sorted."
+48 = "Too slow."
+49 = "Great! Here's your danger money."
+50 = "I told you the doors were rigged!"
+
+51 = "Watch out for suspiciously parked cars. They often contain surprises - some good, some not so good."
+
+52 = "Some of our rivals are doing a deal in the wasteland behind the buildings to the South of the military base. Wipe 'em out."
+53 = "Nice one - now get the rest of them."
+54 = "Great. The last one's making a run for it - eliminate him."
+55 = "A job well done."
+56 = "You let him escape!"
+57 = "You're fecking useless!"
+58 = "These gangs don't trust each other, so watch out for their backup. You're heavily outgunned, so you might like to try running them down, preferably in a vehicle that's tough enough to take a few direct hits."
+
+59 = "Keep an eye out for shortcuts - they're not necessarily shown on the map."
+
+69 = "The boss is about to spring the lads from jail. Drive the bus in the Eastern car park to the prison."
+70 = "Tough luck, kid."
+71 = "Can't you do anything right?"
+72 = "Ok, the boss has just sprung the joint. Get down there before the pigs do!"
+73 = "You're too slow! The police arrived and nicked them all!"
+74 = "Ok, here they come. Wait here for them all to get in."
+75 = "What the hell are you up to? Get back in the bus!"
+76 = "Ok, now quit screwing around!"
+77 = "Great, now take them to the safe house."
+78 = "You fool! You let one of the prisoners die! I'm docking thirty grand off your pay packet for that!"
+79 = "Ok, now wait for all the lads to get off."
+80 = "Well, you well and truly screwed that up, didn't you? Not a single inmate survived!"
+81 = "Nice one! Here's your money - a cool one hundred and fifty grand!"
+82 = "Not too bad, a prison break with only one casualty. Here's you dough - one hundred and twenty grand."
+83 = "How could you let two of my best men die? I'm docking sixty grand from your reward - here's ninety grand."
+84 = "You only managed to rescue two men, you incompetent bastard! You're only getting sixty grand."
+85 = "You weasle! You let four out of five men die! Because I'm a man of my word, I'm still going to pay you, but you're only getting thirty grand."
+
+400 = "I really didn't think anyone would figure out how to get this - well done!"

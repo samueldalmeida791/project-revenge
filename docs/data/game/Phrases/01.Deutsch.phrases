@@ -1,0 +1,98 @@
+# [phrase number],[language code] = "[text]"
+#
+# Language Codes:
+# 0 = English
+
+0 = "Harry hat Schwierigkeiten - geh, hilf ihm."
+1 = "Du bist nutzlos, du Trottel?"
+
+2 = "Das Ziel diesen Levels sind 2.000.000 Punkte. Am Telefon bekommst du die Missionen."
+
+3 = "Mein Gott! Die Werkstatt ist in die Luft geflogen, und Harry war noch drin - lege das Schwein um, welches das zu verantworten hat!"
+4 = "Du hast ihn! Erstaunlich - hier sind hundert Riesen."
+5 = "Du Idiot - du hast ihn entkommen lassen!"
+
+6 = "Einer meiner Mitstreiter glaubt nicht, dass du diesen Job meisterst, so habe ich gewettet, dass du 4 Cops in weniger als 3 Minuten erledigen kannst. Lass' mich nicht verlieren."
+7 = "Einer fertig, noch drei."
+8 = "Zwei sind aus dem Spiel."
+9 = "Das war ein starker Schlag? Ich mag das."
+10 = "Unvergleichlich! Hier ist dein Anteil."
+12 = "Die Zeit ist um, du Versager - du hast mich 500 Riesen gekostet!"
+13 = "Sieht aus, als ob mein Mitstreiter recht in dir hat. Du hast mich eine halbe Million gekostet!"
+
+14 = "Geh' ans Telefon"
+
+15 = "In der Armeebasis im Süden ist ein Quik-e-mart. Walz ihn platt."
+16 = "Das war's - hol dir das Zeug."
+17 = "Sensationell - nun bringe ihn zu Jon's Werkstatt."
+18 = "Du schaffst es nicht, nicht wahr?"
+19 = "Beeindruckend. Hier ist dein Anteil - gut 150 Riesen."
+20 = "Du warst nicht schnell genug."
+
+21 = "Die Bullen wollen unsere Autos untersuchen - mach' schnell, ins Wasser mit den Autos."
+22 = "Ok, nun ins Wasser damit."
+23 = "Brillant! Nun noch eins."
+24 = "Ok, hier ist dein Geld."
+25 = "Du Idiot - du solltest sie versenken! Falls die Bullen irgendwas finden, bin ich sicher, kannst du es irgendwie begreiflich machen."
+26 = "Du vollkommener Schwachkopf! Du hast nicht ein Auto entsorgt!"
+27 = "Du nutzloser Hornochse!"
+28 = "Du warst nicht schnell genug!"
+
+29 = "Du hast den verdammten Van hochgejagt!"
+30 = "Kannst du nicht IRGEND ETWAS richtig machen?"
+
+31 = "Jimmy hat eine Aktentasche hinter der Kirche versteckt. Hole sie."
+32 = "Was ist drin?"
+33 = "Glaube mir, das willst du nicht wissen."
+34 = "Du Idiot!"
+35 = "Ok, nun bringe sie zur vereinbarten Stelle im Park."
+36 = "Jetzt warte auf die Übergabe, aber versteck' dich. Er kommt von Südosten."
+37 = "Du Hornochse! Er hat dich gesehen!"
+38 = "Du hast ihn umgebracht, du Idiot!"
+39 = "Ok, er hat sie. Lass ihn nicht aus den Augen."
+40 = "Du hast ihn entkommen lassen!"
+41 = "Gute Arbeit! Hier deine Bezahlung."
+
+42 = "Sicherheitssystem aktiviert. Dieses Fahrzeug explodiert in 10 Sekunden."
+
+43 = "Gerade ist ein Konkurrent mit einem Truck vor der Bank vorgefahren. Mach ihn fertig."
+44 = "Hast du das wirklich in den Sand gesetzt?"
+45 = "Hervorragend! Er wird uns nicht mehr behelligen. Hier ist dein Geld."
+
+46 = "Wir haben gerade erfahren, dass ein Konkurrent eine Rauschgiftlieferung in einem Eiskremwagen im Norden der Stadt hat. Stiehl sie."
+47 = "Es ist eine Falle! Der Van explodiert in 55 Sekunden oder falls du aussteigen willst. Bring' ihn in Ray's Werkstatt und lass das ändern."
+48 = "Zu langsam."
+49 = "Einzigartig! Hier ist die Gefahrenzulage."
+50 = "Ich sagte doch, die Türen seien manipuliert!"
+
+51 = "Achte auf zwielichtige parkende Autos. Sie enthalten oft Unerwartetes - manchmal gut, manchmal weniger gut."
+
+52 = "Unsere Konkurrenz zieht einen Deal in der Gegend hinter den Gebäuden südlich der Armeebasis ab. Misch' sie auf."
+53 = "Umwerfend - jetzt noch der Rest von denen."
+54 = "Eminent. Der Letzte versucht zu fliehen - eliminiere ihn."
+55 = "Erste Sahne."
+56 = "Er ist entkommen!"
+57 = "Du bist vollkommen nutzlos!"
+58 = "Diese Banden trauen einander nicht, schaue dich nach ihrer Deckung um. Du bist waffenmäßig stark unterlegen, vielleicht willst du sie niederfahren, am besten mit einem Fahrzeug, welches ein paar direkte Treffer verträgt."
+
+59 = "Achte auf Abkürzungen - diese sind nicht unbedingt auf der Karte verzeichnet."
+
+69 = "Der Boss will die Jungs aus dem Knast holen. Fahre den Bus vom östlichen Parkplatz zum Gefängnis."
+70 = "Gutes Gelingen, Junge."
+71 = "Kannst du denn nichts richtig machen?"
+72 = "Ok, der Boss hat es geschafft. Fahr' hin, bevor die Bullen kommen!"
+73 = "Du warst zu langsam! Die Polizei hat alle erwischt!"
+74 = "Ok, hier kommen sie. Warte auf alle."
+75 = "Was zum Teufel machst du da? In den Bus mit dir!"
+76 = "Ok, Schluss jetzt damit!"
+77 = "Sondergleichen, nun ab an einen sicheren Platz."
+78 = "Du Narr! Ein Gefangener ist gestorben! Daher ziehe ich dir 30 Riesen ab!"
+79 = "Ok, jetzt lass die Jungs aussteigen."
+80 = "Gut, du hast es vollkommen vermasselt, nicht wahr? Nicht einer lebt mehr!"
+81 = "Grandios! Hier ist dein Geld - gut 150 Riesen!"
+82 = "Nicht schlecht, ein Knastausbruch mit nur einem Verlust. Hier ist das Geld - hundertundzwanzig Riesen."
+83 = "Wie konntest du zwei meiner besten Leute sterben lassen? Daher ziehe ich dir sechzig Riesen von deiner Belohnung ab - hier sind neunzig Riesen."
+84 = "Nur zwei Männer haben es geschafft, du inkompetenter Bastard! Du bekommst nur sechzig Riesen."
+85 = "Du Trottel! Du hast vier der fünf Männer sterben lassen! Da ich ein Ehrenmann bin, bekommst du eine Bezahlung, aber nur 30 Riesen."
+
+400 = "Ich denke, niemand wird je dahinter kommen, wie das passiert ist - gut gemacht!"
