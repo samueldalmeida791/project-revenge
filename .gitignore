@@ -1,0 +1,21 @@
+# Extracted game data - never commit
+/extracted/
+/disks/
+/mac_version/
+/gba/
+*.adf
+*.iso
+*.bin
+*.cue
+*.toast
+*.lha
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
